@@ -1,8 +1,8 @@
-#Title          ¢ŠE‚Ì‰Ê‚Ä@` World's End
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           ‰öãY’k‚U–Ê‚Ì‹ÈB
-#Memo           ‚à‚Ì‚·‚²‚­‚»‚Á‚±‚Å‚Â‚­‚è‚Ü‚µ‚½B‚¨‚µ‚Ü‚¢B
+#Title          ï¿½ï¿½ï¿½Eï¿½Ì‰Ê‚Ä@ï¿½` World's End
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ï¿½ï¿½Yï¿½kï¿½Uï¿½Ê‚Ì‹ÈB
+#Memo           ï¿½ï¿½ï¿½Ì‚ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Å‚Â‚ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½ï¿½Bï¿½ï¿½ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½B
 #Option         /v/c
 #Filename       T_ST05.M2
 
@@ -46,25 +46,25 @@
 028 001 009 008 004 001 003 008 003 000
 028 018 011 015 002 000 003 008 007 000
 
-A	MXA1MXB1_M3V1L_0t90q0D0*A0@43V111[o4d+8<g>d8<g>d+8<g>f8<gl8>d+<g>d<g>d+<g4>d<g4>f<g4>d<g4:>d+dc<g]4_-2>ccdd+_-2t85q0D0*A0@23V120MWA0MA18,1,6,2*A1g.f.d+c2g.f.d+<a+2>c1.ddd+fg.f.d+c2f.d+.d<a+.f.a+g1.ccdd+d+.d.cg2d.c.<a+>g2c%192d+.d.cg2d.c.<a+>g2c%192
+A	MXA1MXB1V1L_0t90q0D0*A0@43V111[o4d+8<g>d8<g>d+8<g>f8<gl8>d+<g>d<g>d+<g4>d<g4>f<g4>d<g4:>d+dc<g]4_-2>ccdd+_-2t85q0D0*A0@23V120MWA0MA18,1,6,2*A1g.f.d+c2g.f.d+<a+2>c1.ddd+fg.f.d+c2f.d+.d<a+.f.a+g1.ccdd+d+.d.cg2d.c.<a+>g2c%192d+.d.cg2d.c.<a+>g2c%192
 
-B	MXA1MXB1_M3L_0t90q0D0*A0@23V110[l%192o3ggd+:d+]2d+1.@29V120_-2l8g+>d+<g+>d+_-2t85q0D0*A0@23V112[<g1f1d+%168f4]4
+B	MXA1MXB1L_0t90q0D0*A0@23V110[l%192o3ggd+:d+]2d+1.@29V120_-2l8g+>d+<g+>d+_-2t85q0D0*A0@23V112[<g1f1d+%168f4]4
 
-C	MXA1MXB1_M3L_0t90q0D0*A0@23V110[l%192o3cc<g+:g+]2g+1._-2g+2_-2t85q0D0*A0@23V112[>c1<a+1g+%168a+4]4
+C	MXA1MXB1L_0t90q0D0*A0@23V110[l%192o3cc<g+:g+]2g+1._-2g+2_-2t85q0D0*A0@23V112[>c1<a+1g+%168a+4]4
 
-D	MXA1MXB1_M3L_0t90q0D0*A0r%255r%255r%255r32@123V123[l4.o4cl4c.c.c.cc]4_-2t85q0D0*A0@12V112[d+8<g>d8<g>d+8<g>f8<gl8>d+<g>d<g]8
+D	MXA1MXB1L_0t90q0D0*A0r%255r%255r%255r32@123V123[l4.o4cl4c.c.c.cc]4_-2t85q0D0*A0@12V112[d+8<g>d8<g>d+8<g>f8<gl8>d+<g>d<g]8
 
-E	MXA1MXB1_M3L_0t90q0D0*A0l%255rrrrrrr16_-2t85q0D0*A0@23V119D2l8r((o4g.f.d+c2g.f.d+<a+2>c1.ddd+fg.f.d+c2f.d+.d<a+.f.a+g1.ccdd+d+.d.cg2d.c.<a+>g2c%192d+.d.cg2d.c.<a+>g2c%180
+E	MXA1MXB1L_0t90q0D0*A0l%255rrrrrrr16_-2t85q0D0*A0@23V119D2l8r((o4g.f.d+c2g.f.d+<a+2>c1.ddd+fg.f.d+c2f.d+.d<a+.f.a+g1.ccdd+d+.d.cg2d.c.<a+>g2c%192d+.d.cg2d.c.<a+>g2c%180
 
-F	MXA1MXB1_M3
+F	MXA1MXB1
 
-G	t80DF8DS8MXA1MXB1_M3L_0t90q0D0*A0E2,-2,4,1V14[o5d+8<g>d8<g>d+8<g>f8<gl8>d+<g>d<g>d+<g4>d<g4>f<g4>d<g4:>d+dc<g]4_-2>ccdd+_-2t85q0D0*A0E2,-2,4,1V15[d+<g4>d<g4>d+<g4>f<g4>d+<g>d<g]8
+G	t80DF8DS8MXA1MXB1L_0t90q0D0*A0E2,-2,4,1V14[o5d+8<g>d8<g>d+8<g>f8<gl8>d+<g>d<g>d+<g4>d<g4>f<g4>d<g4:>d+dc<g]4_-2>ccdd+_-2t85q0D0*A0E2,-2,4,1V15[d+<g4>d<g4>d+<g4>f<g4>d+<g>d<g]8
 
-H	MXA1MXB1_M3L_0t90q0D0*A0E0,0,0,0V14[l%192o3ggd+:d+]2d+1._-2d+2_-2t85q0D0*A0E0,0,0,0V14[g1f1d+%168f4]4
+H	MXA1MXB1L_0t90q0D0*A0E0,0,0,0V14[l%192o3ggd+:d+]2d+1._-2d+2_-2t85q0D0*A0E0,0,0,0V14[g1f1d+%168f4]4
 
-I	MXA1MXB1_M3
+I	MXA1MXB1
 
-J	MXA1MXB1_M3
+J	MXA1MXB1
 
 K	LR0R1[R2]15R3
 

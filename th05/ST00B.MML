@@ -1,8 +1,8 @@
-#Title          –‚–@w@` Magic Square
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           ‰öãY’k‚Ì‹ÈB
-#Memo           ‚±‚è‚á‚Ü‚½‚Ü‚½B
+#Title          ï¿½ï¿½ï¿½@ï¿½wï¿½@ï¿½` Magic Square
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ï¿½ï¿½Yï¿½kï¿½Ì‹ÈB
+#Memo           ï¿½ï¿½ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½Ü‚ï¿½ï¿½B
 #Option         /v/c
 #Filename       T_ST00B.M2
 
@@ -62,25 +62,25 @@
 031 000 006 008 006 000 000 004 004 000
 031 006 006 008 006 000 000 002 004 000
 
-A	MXA1MXB1_M-3_0t80q0D0@23V114o3g1b1>c1d2t-6cdL_0t20q0D0@250V110r<gb>d_0t75q0D0@250V108))[c.g8c%120<a+>c.f16g16c1.g.>c16d16<g%120a+>c.d16d+16c2l8rc<fgd+gd<a+]3_1t75q0D0@181V119[<g%168f4d+%192g%168f4d+%192]2r2_-1t75q0D0@250V108))[o4c4.gc%120<a+4>c4.f16g16c1.g4.>c16d16<g%120a+4>c4.d16d+16c2rc<fgd+gdf]4
+A	MXA1MXB1_0t80q0D0@23V114o3g1b1>c1d2t-6cdL_0t20q0D0@250V110r<gb>d_0t75q0D0@250V108))[c.g8c%120<a+>c.f16g16c1.g.>c16d16<g%120a+>c.d16d+16c2l8rc<fgd+gd<a+]3_1t75q0D0@181V119[<g%168f4d+%192g%168f4d+%192]2r2_-1t75q0D0@250V108))[o4c4.gc%120<a+4>c4.f16g16c1.g4.>c16d16<g%120a+4>c4.d16d+16c2rc<fgd+gdf]4
 
-B	MXA1MXB1_M-3_0t80q0D0@27V109l1o4cdd+fL_0t20q0D0@43V106r2<d4@99V121l16b>df<b_0t75q0D0@99V120[[>ccgc:cgcc]4<a+a+>f<a+[g+g+>d+<g+g+>d+<g+g+]4[>ccgc:cgcc]4dda+d[d+d+>c<d+:d+>c<d+d+]4ff>d<f]3_1t75q0D0@99V118[[ccgc:cgcc]4<a+a+>f<a+[g+g+>d+<g+g+>d+<g+g+]4]4r2_-1t75q0D0@99V120[[>ccgc:cgcc]4<a+a+>f<a+[g+g+>d+<g+g+>d+<g+g+]4[>ccgc:cgcc]4dda+d[d+d+>c<d+:d+>c<d+d+]4ff>d<f]4
+B	MXA1MXB1_0t80q0D0@27V109l1o4cdd+fL_0t20q0D0@43V106r2<d4@99V121l16b>df<b_0t75q0D0@99V120[[>ccgc:cgcc]4<a+a+>f<a+[g+g+>d+<g+g+>d+<g+g+]4[>ccgc:cgcc]4dda+d[d+d+>c<d+:d+>c<d+d+]4ff>d<f]3_1t75q0D0@99V118[[ccgc:cgcc]4<a+a+>f<a+[g+g+>d+<g+g+>d+<g+g+]4]4r2_-1t75q0D0@99V120[[>ccgc:cgcc]4<a+a+>f<a+[g+g+>d+<g+g+>d+<g+g+]4[>ccgc:cgcc]4dda+d[d+d+>c<d+:d+>c<d+d+]4ff>d<f]4
 
-C	MXA1MXB1_M-3_0t80q0D0@27V109l1o3fgg+a+L_0t20q0D0@43V106r2<g2_0t75q0D0@250V108[>g4.>c8<g%120f4g4.a+16>c16g.d+4.g16>c16<d+%120g4g4.>c16c16<g2)c2.<a+4(]3_1t75q0D0@181V119[<c%168<a+4g+%192>d+%168d4d+%192]2r2_-1t75q0D0@250V108[>g4.>c8<g%120f4g4.a+16>c16g.d+4.g16>c16<d+%120g4g4.>c16c16<g2)c2.d4(]4
+C	MXA1MXB1_0t80q0D0@27V109l1o3fgg+a+L_0t20q0D0@43V106r2<g2_0t75q0D0@250V108[>g4.>c8<g%120f4g4.a+16>c16g.d+4.g16>c16<d+%120g4g4.>c16c16<g2)c2.<a+4(]3_1t75q0D0@181V119[<c%168<a+4g+%192>d+%168d4d+%192]2r2_-1t75q0D0@250V108[>g4.>c8<g%120f4g4.a+16>c16g.d+4.g16>c16<d+%120g4g4.>c16c16<g2)c2.d4(]4
 
-D	MXA1MXB1_M-3_0t80q0D0@23V103D4o3g1b1>c1d2t-6cdL_0t20q0D0r1_0t75q0D0@23V111g%168fd+%192g%168fd+%192@169V114[l16cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4_1t75q0D0@169V114[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4r2_-1t75q0D0@23V110g%168f4d+%192g%168f4d+%192@169V114[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]2[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4
+D	MXA1MXB1_0t80q0D0@23V103D4o3g1b1>c1d2t-6cdL_0t20q0D0r1_0t75q0D0@23V111g%168fd+%192g%168fd+%192@169V114[l16cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4_1t75q0D0@169V114[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4r2_-1t75q0D0@23V110g%168f4d+%192g%168f4d+%192@169V114[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]2[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4
 
-E	MXA1MXB1_M-3_0t80q0D0@23V103r%255r%129L_0t20q0D0r1_0t75q0D0@23V111o4c%168<a+g+%192o5c%168<a+g+%192)[@23V115d+%168dd+%192@169V114l16g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2_1t75q0D0[@23V105d+%168d4d+%192@169V114g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2r2_-1t75q0D0@23V110c%168<a+4g+%192o5c%168<a+4g+%192)@23V115d+%168d4d+%192@169V114g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+[<g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2
+E	MXA1MXB1_0t80q0D0@23V103r%255r%129L_0t20q0D0r1_0t75q0D0@23V111o4c%168<a+g+%192o5c%168<a+g+%192)[@23V115d+%168dd+%192@169V114l16g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2_1t75q0D0[@23V105d+%168d4d+%192@169V114g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2r2_-1t75q0D0@23V110c%168<a+4g+%192o5c%168<a+4g+%192)@23V115d+%168d4d+%192@169V114g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+[<g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2
 
-F	MXA1MXB1_M-3
+F	MXA1MXB1
 
-G	t80DF12DS12DR12MXA1MXB1_M-3_0t80q0D0E1,2,24,1V11l1o4cdd+fL_0t20q0D0E1,2,24,1V11l4r<gb>d_0t75q0D0E0,0,0,0V13g%168fd+%192g%168fd+%192E2,-2,4,1V12[l16>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4_1t75q0D0E2,-2,4,1V12[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4r2_-1t75q0D0E0,0,0,0V13<g%168f4d+%192g%168f4d+%192E2,-2,4,1V12[>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]2[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4
+G	t80DF12DS12DR12MXA1MXB1_0t80q0D0E1,2,24,1V11l1o4cdd+fL_0t20q0D0E1,2,24,1V11l4r<gb>d_0t75q0D0E0,0,0,0V13g%168fd+%192g%168fd+%192E2,-2,4,1V12[l16>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4_1t75q0D0E2,-2,4,1V12[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4r2_-1t75q0D0E0,0,0,0V13<g%168f4d+%192g%168f4d+%192E2,-2,4,1V12[>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]2[cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+d<a+fd+d>cfgca+>c<gcgfd+dc<gfd+>d+f>c<d+>cd+<gfgfd+dd+dcd]4
 
-H	MXA1MXB1_M-3_0t80q0D0E1,2,24,1V11l1o3fgg+a+L_0t20q0D0r4t+48r2._0t75q0D0E0,0,0,0V13>c%168<a+4g+%192o5c%168<a+4g+%192)[E0,0,0,0V16d+%168d4d+%192]4_1t75q0D0[E0,0,0,0V12d+%168d4d+%192E2,-2,4,1V12l16>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2r2_-1t75q0D0E0,0,0,0V13<c%168<a+4g+%192o5c%168<a+4g+%192)E0,0,0,0V16[d+%168d4d+%192]2E0,0,0,0V14[>d+%168d4d+1<g2g4a+4>d+%168f4g1c2.d4]2
+H	MXA1MXB1_0t80q0D0E1,2,24,1V11l1o3fgg+a+L_0t20q0D0r4t+48r2._0t75q0D0E0,0,0,0V13>c%168<a+4g+%192o5c%168<a+4g+%192)[E0,0,0,0V16d+%168d4d+%192]4_1t75q0D0[E0,0,0,0V12d+%168d4d+%192E2,-2,4,1V12l16>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+gdc<a+>g>cd+<g>fgd+<g>d+dc<a+gd+dc>cdgcg>c<d+<g>d+dc<a+>c<a+ga+]2r2_-1t75q0D0E0,0,0,0V13<c%168<a+4g+%192o5c%168<a+4g+%192)E0,0,0,0V16[d+%168d4d+%192]2E0,0,0,0V14[>d+%168d4d+1<g2g4a+4>d+%168f4g1c2.d4]2
 
-I	MXA1MXB1_M-3
+I	MXA1MXB1
 
-J	MXA1MXB1_M-3
+J	MXA1MXB1
 
 K	R0R1R2R3LR4[R5R6R5R7]2[R8R9]2[R10:R9]2R11[R5R6R5R7]2[R8R9]2[R10:R9]2R11[R12]8R13[R12]7R14[R5R6R5R7]2[R12]7R14[R5R6R5R7]2
 
