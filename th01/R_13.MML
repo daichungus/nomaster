@@ -1,7 +1,7 @@
-#Title          ƒAƒCƒŠƒX
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           èËˆÙ“`‚Ì‹ÈB“Á•ÊƒAƒŒƒ“ƒW”Å
+#Title          ï¿½Aï¿½Cï¿½ï¿½ï¿½X
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ËˆÙ“`ï¿½Ì‹ÈBï¿½ï¿½ï¿½ÊƒAï¿½ï¿½ï¿½ï¿½ï¿½Wï¿½ï¿½
 #Option         /v/c
 #Filename       T_R_13.M2
 
@@ -29,25 +29,25 @@
 031 014 003 015 003 000 000 001 000 000
 031 014 003 015 003 000 000 001 000 000
 
-A	MXA1MXB1_M-2_0t64q0D0*A0@12V114L[l8ro3egerdf+drege:f+gab]2f+dag
+A	MXA1MXB1_0t64q0D0*A0@12V114L[l8ro3egerdf+drege:f+gab]2f+dag
 
-B	MXA1MXB1_M-2_0t64q0D0*A0@12V114Lo2b.b8a.a8g.g8a.a8
+B	MXA1MXB1_0t64q0D0*A0@12V114Lo2b.b8a.a8g.g8a.a8
 
-C	MXA1MXB1_M-2_0t64q0D0*A0@23V115MWA0MA24,1,6,2MDA8,1,0*A1Lr%255r%129o4b1.a>d8.<a32>d32<b1.>d2d16e%90<b2a>d8.<a32>d32<b1a2gf+g1a16b%42>d2e1<b2a2b1>d2ef+g%84a8b.a8gf+g1f+2d2d8e8e%168g1f+2a2d8e8e%168l%255rrrrr%132
+C	MXA1MXB1_0t64q0D0*A0@23V115MWA0MA24,1,6,2MDA8,1,0*A1Lr%255r%129o4b1.a>d8.<a32>d32<b1.>d2d16e%90<b2a>d8.<a32>d32<b1a2gf+g1a16b%42>d2e1<b2a2b1>d2ef+g%84a8b.a8gf+g1f+2d2d8e8e%168g1f+2a2d8e8e%168l%255rrrrr%132
 
-D	MXA1MXB1_M-2_0t64q0D0*A0@99V100MWA6MA0,2,-1,15*A2Ll8o6b>gf+ede16d16<ab%60a2b>gf+ede16d16ee%60d2
+D	MXA1MXB1_0t64q0D0*A0@99V100MWA6MA0,2,-1,15*A2Ll8o6b>gf+ede16d16<ab%60a2b>gf+ede16d16ee%60d2
 
-E	MXA1MXB1_M-2_0t64q0D0*A0@99V100MWA6MA0,2,-1,15*A2Ll2o6gf+gf+gf+gf+
+E	MXA1MXB1_0t64q0D0*A0@99V100MWA6MA0,2,-1,15*A2Ll2o6gf+gf+gf+gf+
 
-F	MXA1MXB1_M-2_0t64q0D0*A0@23V115D2((Lr%255r%129o4b1.a>d8.<a32>d32<b1.>d2d16e%90<b2a>d8.<a32>d32<b1a2gf+g1a16b%42>d2e1<b2a2b1>d2ef+g%84a8b.a8gf+g1f+2d2d8e8e%168g1f+2a2d8e8e%168l%255rrrrr%132
+F	MXA1MXB1_0t64q0D0*A0@23V115D2((Lr%255r%129o4b1.a>d8.<a32>d32<b1.>d2d16e%90<b2a>d8.<a32>d32<b1a2gf+g1a16b%42>d2e1<b2a2b1>d2ef+g%84a8b.a8gf+g1f+2d2d8e8e%168g1f+2a2d8e8e%168l%255rrrrr%132
 
-G	t80DF12DS12DR12MXA1MXB1_M-2_0t64q0D0*A0E2,-2,4,1V13Ll8o4b>gf+ede16d16<ab%60a2b>gf+ede16d16ee%60d2
+G	t80DF12DS12DR12MXA1MXB1_0t64q0D0*A0E2,-2,4,1V13Ll8o4b>gf+ede16d16<ab%60a2b>gf+ede16d16ee%60d2
 
-H	MXA1MXB1_M-2_0t64q0D0*A0E2,-2,4,1V13Ll2o4gf+gf+gf+gf+
+H	MXA1MXB1_0t64q0D0*A0E2,-2,4,1V13Ll2o4gf+gf+gf+gf+
 
-I	MXA1MXB1_M-2
+I	MXA1MXB1
 
-J	MXA1MXB1_M-2
+J	MXA1MXB1
 
 K	L[R0]4[R1]16[R2R1]4[R0]12
 
