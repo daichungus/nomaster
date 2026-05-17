@@ -1,9 +1,9 @@
-#Title          –‚–@àˆ¤
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           “Œ•û–²Žž‹ó—p‚Ì‹È
-#Memo           ’†ŠÔƒfƒ‚—p‚Ì‹È
-#Memo           ‚ß‚¿‚á’Z‚¢‚¼`B
+#Title          ï¿½ï¿½ï¿½@ï¿½ï¿½ï¿½ï¿½
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½pï¿½Ì‹ï¿½
+#Memo           ï¿½ï¿½ï¿½Ôƒfï¿½ï¿½ï¿½pï¿½Ì‹ï¿½
+#Memo           ï¿½ß‚ï¿½ï¿½ï¿½Zï¿½ï¿½ï¿½ï¿½ï¿½`ï¿½B
 #Option         /v/c
 #Filename       T_DEMO2.M
 
@@ -55,25 +55,25 @@
 031 002 000 004 015 029 000 000 003 000
 006 004 000 005 015 000 000 012 003 000
 
-A	MXA1MXB1_M5t77q0D0C24L@99V119o5dd+c<g>cd<a+g
+A	MXA1MXB1t77q0D0C24L@99V119o5dd+c<g>cd<a+g
 
-B	MXA1MXB1_M5t77q0D0C24@99V119[o4a+>c<gd+ga+gd+]8)[>a+>c<gd+ga+gd+]8L[<a+>c<gd+ga+gd+]8[>a+>c<gd+ga+gd+]8
+B	MXA1MXB1t77q0D0C24@99V119[o4a+>c<gd+ga+gd+]8)[>a+>c<gd+ga+gd+]8L[<a+>c<gd+ga+gd+]8[>a+>c<gd+ga+gd+]8
 
-C	MXA1MXB1_M5t77q0D0C24LL@29V127[o4ccgcccgc]4[<g+g+>d+<g+]4[a+a+>f<a+]4
+C	MXA1MXB1t77q0D0C24LL@29V127[o4ccgcccgc]4[<g+g+>d+<g+]4[a+a+>f<a+]4
 
-D	MXA1MXB1_M5t77q0D0C24@100V109l%96ro5crcrcrdLl4<g>cdd+gca+>c
+D	MXA1MXB1t77q0D0C24@100V109l%96ro5crcrcrdLl4<g>cdd+gca+>c
 
-E	MXA1MXB1_M5t77q0D0C24@100V109l%96ro4grgrgra+%72>f1L[l4<d+ga+>cd+d+gg]8[d+ga+>cd+fg>c]8
+E	MXA1MXB1t77q0D0C24@100V109l%96ro4grgrgra+%72>f1L[l4<d+ga+>cd+d+gg]8[d+ga+>cd+fg>c]8
 
-F	MXA1MXB1_M5_6t77q0D0C24@121V127l%96o1cccc[l1cccc]4@210l%96{o4co1c}{c>c}{c>c}c@121o1c1LV127@122l4c(((ccc)))
+F	MXA1MXB1_6t77q0D0C24@121V127l%96o1cccc[l1cccc]4@210l%96{o4co1c}{c>c}{c>c}c@121o1c1LV127@122l4c(((ccc)))
 
-G	t70DF12DS2MXA1MXB1_M5t77q0D0C24E1,2,24,1V16l%96ro6crcrcrdLl4o4g>cdd+gca+>c
+G	t70DF12DS2MXA1MXB1t77q0D0C24E1,2,24,1V16l%96ro6crcrcrdLl4o4g>cdd+gca+>c
 
-H	MXA1MXB1_M5t77q0D0C24E1,2,24,1V16l%96ro5grgrgra+%72>f1L[l4o4d+ga+>cd+d+gg]8[d+ga+>cd+fg>c]8
+H	MXA1MXB1t77q0D0C24E1,2,24,1V16l%96ro5grgrgra+%72>f1L[l4o4d+ga+>cd+d+gg]8[d+ga+>cd+fg>c]8
 
-I	MXA1MXB1_M5
+I	MXA1MXB1
 
-J	MXA1MXB1_M5
+J	MXA1MXB1
 
 K	[R0]3R1[R2]3R3L[R4]3R5
 

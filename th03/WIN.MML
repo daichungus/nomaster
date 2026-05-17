@@ -1,9 +1,9 @@
 #Title          You Win ...
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           “Œ•û–²‹ó—p‚Ì‹È
-#Memo           ƒEƒBƒi[ƒfƒ‚‚Ì‹ÈB
-#Memo           ˆÃ‚¢‚Å‚·B‚Å‚à‘å•ÏB
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½pï¿½Ì‹ï¿½
+#Memo           ï¿½Eï¿½Bï¿½iï¿½[ï¿½fï¿½ï¿½ï¿½Ì‹ÈB
+#Memo           ï¿½Ã‚ï¿½ï¿½Å‚ï¿½ï¿½Bï¿½Å‚ï¿½ï¿½ï¿½ÏB
 #Option         /v/c
 #Filename       T_WIN.M
 
@@ -31,25 +31,25 @@
 031 000 000 000 000 030 000 008 003 000
 031 016 000 008 002 000 000 004 003 000
 
-A	MXA1MXB1_M-4C24@12V109r%39o4e8f+8g+8V117l2f+.g+.aa.g+.et-4g+.t-4a.t-4bt-8>e.t-8f+.t-8g+t+32r1((a%96&t-24(a%96
+A	MXA1MXB1C24@12V109r%39o4e8f+8g+8V117l2f+.g+.aa.g+.et-4g+.t-4a.t-4bt-8>e.t-8f+.t-8g+t+32r1((a%96&t-24(a%96
 
-B	MXA1MXB1_M-4C24@181V111r%48o2a%96b%96r1((>c+%96&(c%96
+B	MXA1MXB1C24@181V111r%48o2a%96b%96r1((>c+%96&(c%96
 
-C	MXA1MXB1_M-4C24@181V111r%48o2d%96e%96r1((f+%96&(f+%96
+C	MXA1MXB1C24@181V111r%48o2d%96e%96r1((f+%96&(f+%96
 
-D	MXA1MXB1_M-4C24@12r%48V114l2o4d.e.f+f+.e.<b>e.f+.g+b.b.>er1((f+%96&(f+%96
+D	MXA1MXB1C24@12r%48V114l2o4d.e.f+f+.e.<b>e.f+.g+b.b.>er1((f+%96&(f+%96
 
-E	MXA1MXB1_M-4C24@101V109r%48[o4f+g+a>c+:<b>c+<g+>c+]3<bag+ag+ab>eef+g+br1[f+g+>c+r(]4[<f+g+>cr(]4
+E	MXA1MXB1C24@101V109r%48[o4f+g+a>c+:<b>c+<g+>c+]3<bag+ag+ab>eef+g+br1[f+g+>c+r(]4[<f+g+>cr(]4
 
-F	MXA1MXB1_M-4
+F	MXA1MXB1
 
-G	t86MXA1MXB1_M-4C24E2,-1,24,1V6r%48V11l2o4d.e.f+f+.e.<b>e.f+.g+b.b.>er1((f+%96&(f+%96
+G	t86MXA1MXB1C24E2,-1,24,1V6r%48V11l2o4d.e.f+f+.e.<b>e.f+.g+b.b.>er1((f+%96&(f+%96
 
-H	MXA1MXB1_M-4C24E2,-2,4,1V11r%48[o5f+g+a>c+:<b>c+<g+>c+]3<bag+ag+ab>eef+g+br1[f+g+>c+r(]4[<f+g+>cr(]4
+H	MXA1MXB1C24E2,-2,4,1V11r%48[o5f+g+a>c+:<b>c+<g+>c+]3<bag+ag+ab>eef+g+br1[f+g+>c+r(]4[<f+g+>cr(]4
 
-I	MXA1MXB1_M-4
+I	MXA1MXB1
 
-J	MXA1MXB1_M-4
+J	MXA1MXB1
 
 K	t+48R0t-48R1R2R3
 

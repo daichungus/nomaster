@@ -1,9 +1,9 @@
 #Title          Game Over
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           “Œ•û–²‹ó—p‚Ì‹È
-#Memo           ƒQ[ƒ€ƒI[ƒo[‚Ì‹ÈB
-#Memo           ‚±‚ñ‚ÈŠ´‚¶Hiˆá‚¢‚Ü‚·j
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½pï¿½Ì‹ï¿½
+#Memo           ï¿½Qï¿½[ï¿½ï¿½ï¿½Iï¿½[ï¿½oï¿½[ï¿½Ì‹ÈB
+#Memo           ï¿½ï¿½ï¿½ï¿½ÈŠï¿½ï¿½ï¿½ï¿½Hï¿½iï¿½á‚¢ï¿½Ü‚ï¿½ï¿½j
 #Option         /v/c
 #Filename       T_OVER.M
 
@@ -23,25 +23,25 @@
 028 000 008 000 003 033 002 012 007 000
 026 010 007 006 002 000 001 004 007 000
 
-A	MXA1MXB1_M-10@101V119l8ro4ccdd+4dc4<a+>c2.
+A	MXA1MXB1@101V119l8ro4ccdd+4dc4<a+>c2.
 
-B	MXA1MXB1_M-10@12V119r2o4g.f.g2.
+B	MXA1MXB1@12V119r2o4g.f.g2.
 
-C	MXA1MXB1_M-10@12V119r2o4c.<a+.c2.
+C	MXA1MXB1@12V119r2o4c.<a+.c2.
 
-D	MXA1MXB1_M-10@101V111ro4c8c8d8d+d8c<a+8>c2.
+D	MXA1MXB1@101V111ro4c8c8d8d+d8c<a+8>c2.
 
-E	MXA1MXB1_M-10@12V119r%120o4d+2.
+E	MXA1MXB1@12V119r%120o4d+2.
 
-F	MXA1MXB1_M-10
+F	MXA1MXB1
 
-G	t82MXA1MXB1_M-10E1,2,24,1V12l8ro5ccdd+4dc4<a+r4E2,-2,4,1V12l16r.>cdd+g)>cdd+g>c4
+G	t82MXA1MXB1E1,2,24,1V12l8ro5ccdd+4dc4<a+r4E2,-2,4,1V12l16r.>cdd+g)>cdd+g>c4
 
-H	MXA1MXB1_M-10E2,-2,4,1V13r1.l16o5cdd+g)>cdd+g>c4
+H	MXA1MXB1E2,-2,4,1V13r1.l16o5cdd+g)>cdd+g>c4
 
-I	MXA1MXB1_M-10
+I	MXA1MXB1
 
-J	MXA1MXB1_M-10
+J	MXA1MXB1
 
 K	R0
 
