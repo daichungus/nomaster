@@ -1,0 +1,58 @@
+#Title          永遠の満月
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           エンディングテーマ
+#Memo           これこそ、場面に合わない曲というもの。
+#Option         /v/c
+#Filename       T_DEMO5.M
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@059 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 012 004 006 002 040 001 012 003 000
+024 012 004 008 003 000 001 004 007 001
+021 012 004 006 002 035 001 012 007 000
+024 012 004 008 003 000 001 004 003 001
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+A	MXA1MXB1t65q0D0@12V122L[ro4g8f8g>c<a+>c8<a+8gf8d+8f.g8c2f.g8d2cg8f8g>c<a+>cd<gg.>c8c2d.d+.f]2d+.c.fd+.c.a+g.c.fd.d+.fg.c.fd.<a+.fg.>c%60<gfd+d
+
+B	MXA1MXB1t65q0D0@101V122Ll1o2gfd+dd+dd+f
+
+C	MXA1MXB1t65q0D0@101V122Ll1o2c<a+g+g>c<a+g+a+
+
+D	MXA1MXB1t65q0D0@12V114LD2r8[ro4g8f8g>c<a+>c8<a+8gf8d+8f.g8c2f.g8d2cg8f8g>c<a+>cd<gg.>c8c2d.d+.f]2d+.c.fd+.c.a+g.c.fd.d+.fg.c.fd.<a+.fg.>c2)<d+dc<a+(
+
+E	MXA1MXB1t65q0D0@59V111D0Lr%255r%255r%255r32[l8o4cdg>cdgdco3a+>cfa+>cfc<a+<g+a+>d+g+a+>d+<a+g+<ga+>dga+>d<a+gcdg>cdgdco3a+>cfa+>cfc<a+<g+a+>d+g+a+>d+<a+g+>cdf>cdfdc]2
+
+F	MXA1MXB1
+
+G	t70MXA1MXB1t65q0D0E2,-1,24,1V12Lr8[ro4g8f8g>c<a+>c8<a+8gf8d+8f.g8c2f.g8d2cg8f8g>c<a+>cd<gg.>c8c2d.d+.f]2d+.c.fd+.c.a+g.c.fd.d+.fg.c.fd.<a+.fg.>c2)<d+dc<a+(
+
+H	MXA1MXB1t65q0D0E2,-2,4,1V16D0Lr%255r%255r%255r32[l8o4cdg>cdgdco3a+>cfa+>cfc<a+<g+a+>d+g+a+>d+<a+g+<ga+>dga+>d<a+gcdg>cdgdco3a+>cfa+>cfc<a+<g+a+>d+g+a+>d+<a+g+>cdf>cdfdc]2
+
+I	MXA1MXB1
+
+J	MXA1MXB1
+
+K	L[R0]7R1[R2]8[R2]8
+
+R0	r1
+R1	\V56l8@128cccccc@130cc
+R2	\V56@129c4@130c4@129c8\V45c8\V56@130c4

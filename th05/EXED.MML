@@ -1,0 +1,116 @@
+#Title          Peaceful Romancer
+#Composer       ÇyÇtÇmÅiëæìcÅj
+#Arranger       ÇyÇtÇmÅiëæìcÅj
+#Memo           âˆ„YíkÉGÉLÉXÉgÉâÉGÉìÉfÉBÉìÉO
+#Memo           òaïóÇ…Ç»ÇËÇ´ÇÁÇ»Ç¢ÅiãÉÅj
+#Option         /v/c
+#Filename       T_EXED.M2
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@023 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 002 000 030 003 004 003 000
+031 002 000 007 003 000 000 004 003 000
+031 000 000 002 000 031 003 002 007 000
+031 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@029 002 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 004 005 008 030 000 008 000 000
+031 012 004 005 002 050 000 001 003 000
+031 012 004 005 002 020 000 000 003 000
+031 016 004 006 001 000 000 001 004 000
+
+;INS ALG  FB 
+@169 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 012 004 012 040 000 008 007 000
+031 014 009 008 007 000 000 004 007 000
+031 018 012 004 012 040 000 008 003 000
+031 014 009 008 007 000 000 004 003 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+;INS ALG  FB 
+@229 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 004 000 000 000 015 007 000
+031 015 020 015 001 000 000 000 007 000
+031 021 000 006 015 000 000 001 003 000
+031 015 000 006 015 000 000 002 003 000
+
+;INS ALG  FB 
+@234 005 003
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 021 000 008 015 000 000 001 000 000
+031 015 000 008 015 000 000 002 000 000
+031 015 000 008 015 000 000 002 000 000
+031 015 000 008 015 000 000 002 000 000
+
+;INS ALG  FB 
+@241 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 013 000 015 003 000
+031 021 016 008 003 000 000 008 007 000
+031 000 000 000 000 009 000 012 007 000
+031 021 016 008 003 000 000 008 007 000
+
+;INS ALG  FB 
+@250 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 003 000 011 001 032 000 008 004 000
+031 000 000 011 001 002 000 004 004 000
+031 000 001 011 001 002 000 002 004 000
+031 006 003 011 004 002 000 004 004 000
+
+;INS ALG  FB 
+@251 007 000
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 015 000 000 000 008 000 000
+031 000 000 015 000 000 000 004 000 000
+031 000 000 015 000 000 000 002 000 000
+031 000 000 015 000 000 000 001 000 000
+
+A	MXA1MXB1_M3C24r%48L_0t73q0D0*A0@250V115[o4e%144:egbrdf+ar]4<b>ef+gdf+ga_0t73q0D0*A0@250V116e1.g2f+2gf+e2d2e1.b2e1d1<b1.a2b%48>e1.l2def+gae1.gf+g4f+4ede1.be1d1e1.be1d1e%72f+1_0t73q0D0*A0@250V116g.a.ba.g.f+e.d.<b>e%48g.a.ba.>d.<ag.f+.ee%48g.a.ba.g.f+e.d.<b>e%48g.a.ba.b.>dd+.f+.bd+.f+.b_3t74q0D0*A0@250V120MWA0MA48,1,6,2*A1[<f%48>c%42&{c<f}4&f%48d+%48f%168d+1l%48f>c<a+>ec%192f>c%42&{c<f}4&fd+f%168g1f>c<a+>d+:c%168<d+1]2>f%192
+
+B	MXA1MXB1_M3V124C24r%48L_0t73q0D0*A0@29V124[o4e2e2e2eee2eel2eeeel4eeeeeebedf+adc2c2c2ccc2ccl2ccccl4ccccccgcdf+ad]2_0t73q0D0*A0@29V124[eereerbeeebeereedrddddaddaddddddccgrccgcccgrccgcdrddddaddadddddd]2_0t73q0D0*A0@23V120[o2g%48a%48b%96]4_3t74q0D0*A0@29V127[o4c+rc+rc+rc+c+c+rc+c+c+c+g+c+d+rd+rd+rd+d+d+rd+d+d+d+a+d+ff>c<ff>c<ffff>c<ff>c<ff>c>c<ccc>c<ccc>c<cc<d+>a+<d+>a+<c+rc+rc+rc+c+c+rc+c+c+c+g+c+ererereeereeeea+eff>c<ff>c<ffff>c<ff>c<ff>c>c<ccc>c<ccc>c<cc<d+>a+<d+>a+[<c+rc+rc+rc+c+c+rc+c+c+c+g+c+d+rd+rd+rd+d+d+rd+d+d+d+a+d+ff>c<ff>c<ffff>c<ff>c<ff>c>c<ccc>c<ccc>c<cc<d+>a+<d+>a+]2]2
+
+C	MXA1MXB1_M3C24_0t73q0D0*A0V116@234o2c(ccc)c(c)V122@229>ccL*A0D0[[V116@234l2<ccV122@229>c@241V110o7c]2]4[[V116@234l4o2c@241V110o7cV122@229o3c@241V110o7c]4]4_0t73q0D0*A0[[V116@234o2c@241V110o7cV122@229o3c@241V110o7c]4]8_0t73q0D0*A0@23V116[o2c%48d%48:e%96]4d+%96_3t74q0D0*A0@250V120([l%48o4c+d+c<a+g+%192>c+d+ea+f%192>c+d+c<a+g+%192>c+d+d+a+:f%192]2g+%192
+
+D	MXA1MXB1_M3C24r%48L_0t73q0D0*A0@169V110[l2ro5eeree4dd4e]4[[l4eegb]3egbe]4_0t73q0D0*A0@12V112[l2<b>geg<b>bag<a>f+df+<a>agf+<g>ece<g>gf+e<a>f+df+<a>agf+]2_0t73q0D0*A0@181V114[<e%72l4eb>eb]7<d+%96_3t74q0D0*A0MWA6MA0,1,-1,16*A2@251V112q0[l2r>g+g+rg+g+4:gg4g+]4a+a+4g+rg+g+rg+g+4gg4g+ra+a+ra+a+4gg4g+rg+g+rg+g+4gg4g+rg+g+rg+g+4a+a+4g+[[rg+g+rg+g+4:gg4g+]4a+a+4g+]2@23V115q1*A0[r<g+g+rg+g+4:gg4g+]4a+a+4g+rg+g+rg+g+4gg4g+ra+a+ra+a+4gg4g+rg+g+rg+g+4gg4g+rg+g+rg+g+4a+a+4g+[[rg+g+rg+g+4:gg4g+]4a+a+4g+]2
+
+E	MXA1MXB1_M3C24r%48L_0t73q0D0*A0@169V110[l2ro4bbrbb4bb4b]4[l4bbbgbbgb]8_0t73q0D0*A0@12V112[l2ebabeef+gdagaddeacgf+gccdgdagaddea]2_0t73q0D0*A0@181V114[c%72l4ce>ce:o3b%72b>eb>e]4o3f+%96_3t74q0D0*A0MWA6MA0,1,-1,16*A2@251V112q0[l2ro5ffrff4:d+d+4f]4gg4frffrff4d+d+4frggrgg4ee4frffrff4d+d+4frffrff4gg4f[[r>ffrff4:d+d+4f]4gg4f]2@23V115q1*A0[ro4ffrff4:d+d+4f]4gg4frffrff4d+d+4frggrgg4ee4frffrff4d+d+4frffrff4gg4f[[r>ffrff4:d+d+4f]4gg4f]2
+
+F	MXA1MXB1_M3C24r%48L_0t73q0D0*A0@250V115[o3b%144:bb>er<aa>d(<a)]4ggabaab>d_0t73q0D0*A0@250V116<b1.b2b2bbb2b2a1.a2a1a1g1.f+2g%48a1.l2agab>d<b1.bbb4b4bba1.aa1a1g1.gg1f+1g%72a1_0t73q0D0*A0@250V116>c.c.cd.d.d<b.b.gb%48>c.c.cd.f+.d<b.b.bb%48>c.c.cd.d.d<b.b.gb%48>c.c.cd.d.f+f+.b.>d+<f+.a.>d+_3t74q0D0*A0[[V116@234l4o2c@241V110o7cV122@229o3c@241V110o7c]4]31V122@229o3cccccccccccccccc
+
+G	t80DF28DS24DR20MXA1MXB1_M3C24r%48L_0t73q0D0*A0E2,-2,4,1V15[l2ro5eeree4dd4e]4[[l4eegb]3egbe]4_0t73q0D0*A0E2,-2,4,1V15[l2<b>geg<b>bag<a>f+df+<a>agf+<g>ece<g>gf+e<a>f+df+<a>agf+]2_0t73q0D0*A0E1,2,24,1V14[<e%72l4eb>eb]7<d+%96_3t74q0D0*A0E2,-2,4,1V15[l2r>g+g+rg+g+4:gg4g+]4a+a+4g+rg+g+rg+g+4gg4g+ra+a+ra+a+4gg4g+rg+g+rg+g+4gg4g+rg+g+rg+g+4a+a+4g+[[rg+g+rg+g+4:gg4g+]4a+a+4g+]2E1,2,24,1V14[r<g+g+rg+g+4:gg4g+]4a+a+4g+rg+g+rg+g+4gg4g+ra+a+ra+a+4gg4g+rg+g+rg+g+4gg4g+rg+g+rg+g+4a+a+4g+[[rg+g+rg+g+4:gg4g+]4a+a+4g+]2
+
+H	MXA1MXB1_M3C24r%48L_0t73q0D0*A0E2,-2,4,1V15[l2ro4bbrbb4bb4b]4[l4bbbgbbgb]8_0t73q0D0*A0E2,-2,4,1V15[l2ebabeef+gdagaddeacgf+gccdgdagaddea]2_0t73q0D0*A0E1,2,24,1V14[c%72l4ce>ce:o3b%72b>eb>e]4o3f+%96_3t74q0D0*A0E2,-2,4,1V15[l2ro5ffrff4:d+d+4f]4gg4frffrff4d+d+4frggrgg4ee4frffrff4d+d+4frffrff4gg4f[[r>ffrff4:d+d+4f]4gg4f]2E1,2,24,1V14[ro4ffrff4:d+d+4f]4gg4frffrff4d+d+4frggrgg4ee4frffrff4d+d+4frffrff4gg4f[[r>ffrff4:d+d+4f]4gg4f]2
+
+I	MXA1MXB1_M3
+
+J	MXA1MXB1_M3
+
+K	C24R0L[R1]4[R2]3R3[R2]7R5R4[R2]3R5[[R2]3R3[R2]3R5]4
+
+R0	r1\V55@256c1
+R1	\V55l1@1cccc
+R2	[l4@129c@128c@130c@128c]4
+R3	[l4@129c@128c@130c@128c]2@258ccc2cccc
+R4	[@512c%72l4@129cccc@512c%72:@129c1]2\V60@514c1\V55
+R5	\V60l4@64cccccccccccccccc

@@ -1,0 +1,52 @@
+#Title          Peaceful (86)
+#Composer       ‚y‚t‚mi‘¾“cj
+#Arranger       ‚y‚t‚mi‘¾“cj
+#Memo           ƒOƒbƒhƒGƒ“ƒh‚Ì‹ÈB
+#Memo           ‚¤`‚ñAˆÃ‚¢`(^^;
+#Option         /v/c
+#Filename       T_END2.M86
+
+;INS ALG  FB 
+@079 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+015 000 000 002 000 030 003 002 003 000
+013 002 000 007 003 000 000 004 003 000
+015 000 000 002 000 031 003 002 007 000
+012 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1_M5_0t52D0q0@181V119Lo4d+2.gd2.d+8g8c1.l8dd+fgg2.>c4d2.<a+4g1.gfd+d)d+2.g4d2.g4c1.dd+fgg2.>c4d2.<a+4f32g32f32g%135gfd+dt55[r%255r%255r%255r32]2t52
+
+B	MXA1MXB1_M5_0t52D0q0@181V119Lo2g1f1d+%168fg1a+1g%168<a+t60[[l8>cg]4[<a+>f]4[<g+>d+]7<a+>f[cg]4[da+]4[d+g]4[dg]3<a+>d]2g1f1d+%168f4g1a+1g%168<a+4
+
+C	MXA1MXB1_M5_0t52D0q0@181V119Lo2c1<a+1g+%168a+>c1d1d+1d2.d
+
+D	MXA1MXB1_M5_0t52D0q0@79V111Lr%255r%255r%255r32[o3g1f1d+%168fg1a+1g%168<a+]3
+
+E	MXA1MXB1_M5_0t52D0q0@181V117D-2Lo3d+2.gd2.gc1.l8dd+fgg2.>c4d2.<a+4g1.gfd+dd+2.g4d2.d+gc1.dd+fgg2.>c4d2.<a+4g1.gfd+d[r%255r%255r%255r32]2
+
+F	MXA1MXB1_M5
+
+G	t80DF24DS20DR20MXA1MXB1_M5_0t52D0q0LE2,-2,24,1V16([l8o4d+fg>c<gfd+dd+fg>d+dc<a+fgfd+dd+fgcd+fgc:dd+fg]2E2,1,0,1V15gfd+dd+2.g4d2.g4c1.dd+fgg2.>c4d2.<a+4f16g%138gfd+dE2,-2,4,1V16[d+2.g4d2.g4c1.dd+fgg2.>c4d2.<a+4g1.gfd+d]2
+
+H	MXA1MXB1_M5_0t52D0q0LE2,-2,24,1V16o4c2.d+<a+2.>c8d+8<g+1.l8a+>cdd+g2.>c4d2.<a+4g1.E2,1,0,1V15d+dc<a+>c2.d+4<a+2.>cd+<g+1.a+>cdd+d+2.g4a+2.g4d+1d2d+dc<a+E2,-2,4,1V16[>c2.d+4<a+2.>d+4<g+1.a+>cdd+d+2.g4a+2.g4d+1d2d+dc<a+]2
+
+I	MXA1MXB1_M5
+
+J	MXA1MXB1_M5
+
+K	L[R0R0R0:R1]2R2[R3]8[R4]8[R1]7R5
+
+R0	\V45@128c1
+R1	r1
+R2	\V55r%84@129c16c16
+R3	[\V55@129c8\V50@256c8]4
+R4	[\V55@128c4]4
+R5	\V55r%84@128c16c16

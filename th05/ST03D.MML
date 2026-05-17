@@ -1,0 +1,99 @@
+#Title          — Ø‚è‚Ì­—@` Judas Kiss
+#Composer       ‚y‚t‚mi‘¾“cj
+#Arranger       ‚y‚t‚mi‘¾“cj
+#Memo           ‰öãY’k‚S–Êƒ{ƒX‚R‚Ì‹ÈB
+#Memo           ’Z‰ß‚¬B
+#Option         /v/c
+#Filename       T_ST03D.M2
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@023 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 002 000 030 003 004 003 000
+031 002 000 007 003 000 000 004 003 000
+031 000 000 002 000 031 003 002 007 000
+031 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@029 002 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 004 005 008 030 000 008 000 000
+031 012 004 005 002 050 000 001 003 000
+031 012 004 005 002 020 000 000 003 000
+031 016 004 006 001 000 000 001 004 000
+
+;INS ALG  FB 
+@043 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 028 000 002 000 000
+031 014 003 015 003 000 000 008 000 000
+031 014 003 015 003 000 000 004 000 000
+031 014 003 015 003 000 000 004 000 000
+
+;INS ALG  FB 
+@099 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 029 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+;INS ALG  FB 
+@123 000 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+020 001 009 008 004 001 003 008 003 000
+024 001 009 008 004 001 003 008 003 000
+028 001 009 008 004 001 003 008 003 000
+028 018 011 015 002 000 003 008 007 000
+
+A	MXA1MXB1_M1_0t80q0D0*A0@101V116[l8o3c.e.a]3ceacd.f.aeg>c<ef.g+.>c<ga+>d+c+L_0t80q0D0*A0@123V127r4o2g+4@12V115[[l16o4g+fca+gd+g+c]10[gg+a+ggfee]2[g+fca+gd+g+c]4]2_0t80[q0D0*A0@101V116[q1D0[>c<fa+fg+fgd+fc<a+>c<g+>c<g>c]3>c<ea+eg+egcec<a+>c<g+>c<g>eq0D0[o6c<fa+fg+fgd+fc<a+>c<g+>c<g>c]3>c<ea+eg+egcec<a+>c<g+>c<g>e]2:_-3]2
+
+B	MXA1MXB1_M1_0t80q0D0*A0@43V114o3e%192l2fgg+a+L_0t80q0D0*A0r@29V120[[l16>c+c+g+c+c+g+c+c+]2[d+d+a+d+d+a+a+d+]2[fr>c<ff>c<ff]4[c+c+g+c+c+g+c+c+]2[eea+eea+a+e]2[fr>c<ff>c<ff]4]2_0t80[q0D0*A0@29V124[[fr>c<ff>c<ff]2[c+c+g+c+c+g+c+c+]2[<a+a+>f<a+a+>f<a+a+]2[>ccgccgcc]2[frffffff]2[c+c+g+g+g+c+rg+]2[d+d+a+a+a+d+ra+]2[>ecgcecgc]2]2:_-3]2
+
+C	MXA1MXB1_M1_0t80q0D0*A0@43V114o2a%192l2a+>cc+d+L_0t80q0D0*A0r@12V115[[l16>fc<g+>gd+cf<g+]8[o5fc<g+>gd+cf<g+]2>ec<a+g+gg+a+>ea+g+gfec<a+g+[fc<g+>gd+cf<g+]4]2_0t80[q0D0*A0@43V114([D2q1[o6c<fa+fg+fgd+fc<a+>c<g+>c<g>c]3>c<ea+eg+egcec<a+>c<g+>c<g>eD0q0[>c<fa+fg+fgd+fc<a+>c<g+>c<g>c]3>c<ea+eg+egcec<a+>c<g+>c<g>e]2:_-3]2
+
+D	MXA1MXB1_M1_0t80q0D0*A0@12V112[o4a]7l16>c<aecl8ffffggggg+g+g+g+a+a+a+a+L_0t80q0D0*A0r2@99V113q2[l4o6ccccccccg+g+g+g+gfd+<a+>cccceeeecccccccc]2_0t80[q0D0*A0@23V115o3f%192&f2.ge2a+2g+2.>f<g+2>g+2g1g+2a+2f%192&f2.ge2a+2g+2.>f<g+2>g+2g1g+2a+2:_-3]2
+
+E	MXA1MXB1_M1_0t80q0D0*A0@12V112[o4e]7l16aec<al8>ddddeeeeffffggggL_0t80q0D0*A0r2@99V113q2[l4>ffffffff>ccccccc<gffffa+a+a+a+ffffffff]2_0t80[q0D0*A0[@101V114[[l16<ffff]3>cccc]3[<a+ege]3@43V112)>g+8a+8([g+cgcfcd+cc<g+gg+fg+d+g+]3>g+cgcfcd+cc<g+gg+fg+d+c]2:_-3]2
+
+F	MXA1MXB1_M1
+
+G	t80DF18DS18DR12MXA1MXB1_M1_0t80q0D0*A0E2,-2,4,1V14[o4a]7l16>c<aecl8ffffggggg+g+g+g+a+a+a+a+L_0t80q0D0*A0r2E0,0,0,0V14[[<g+1a+1>c%192]2]2_0t80[q0D0*A0E0,0,0,0V15<f%192&f2.g4e2a+2g+2.>f4<g+2>g+2g1g+2a+2f%192&f2.g4e2a+2g+2.>f4<g+2>g+2g1g+2a+2:_-3]2
+
+H	MXA1MXB1_M1_0t80q0D0*A0E2,-2,4,1V14[o4e]7l16aec<al8>ddddeeeeffffggggL_0t80q0D0*A0r2E0,0,0,0V14[<c+1d+1f%192c+1e1f%192]2_0t80[q0D0*A0[E2,-2,4,1V14[[l16o5ffff]3>cccc]3[<a+ege]3E0,0,0,0V16)g+8a+8([g+cgcfcd+cc<g+gg+fg+d+g+]3>g+cgcfcd+cc<g+gg+fg+d+c]2:_-3]2
+
+I	MXA1MXB1_M1
+
+J	MXA1MXB1_M1
+
+K	R0R0R1R1LR6[[R2]7R3[R4]7:R5]1R8[[R11]3R12[R4]3:R5]2R10[R0]8[R1]8
+
+R0	\V54l4@129cccc
+R1	\V54[l8@513c@128c@129c@128c]2
+R2	\V54[@257c8@128c16c16@130c8@128c16c16]2
+R3	\V54[@258c8l16@128cc]2\V60@258c@2ccc@258c@2ccc
+R4	\V54[l16@257c@128c@130c@128c@257c@128c@130c@129c]2
+R5	\V54l16@257c@128c@130c@128c@129c@128c@130c@129c@514c@1c@257c@1c@130c@2c@258c@2c
+R6	r2
+R7	\V54@64c4@514c8l16@129cc[c@128c@130c@128c]2
+R8	\V60l16@514c@1cc@514c@1ccl12@514c.[ccc]2
+R9	l16@128cccccccc
+R10	\V60[l16@514c@1cc@514c@1cc@514c8]2
+R11	\V54@64c4@514c8@129c16c16[c8@130c8]2
+R12	\V54@64c4@514c8@129c16c16c8l16@130c@129c@514c@64ccc

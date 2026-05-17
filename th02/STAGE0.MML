@@ -1,0 +1,90 @@
+#Title          îéóÌÅ@Å`Eastern Wind
+#Composer       ÇyÇtÇmÅiëæìcÅj
+#Arranger       ÇyÇtÇmÅiëæìcÅj
+#Memo           ÇrÇsÇ`ÇfÇdÅ@ÇPÇÃã»
+#Memo           çÏÇËíºÇµÇΩÇÁÅAëΩè≠à√Ç≠Ç»ÇøÇ·Ç¡ÇΩÇ©Ç»ÅB
+#Memo           Ç≈Ç‡Ç‹ÇæÅAãñÇπÇÈÉåÉxÉãÇ≈Ç∑ÅB
+#Option         /v/c
+#Filename       T_STAGE0.M
+
+;INS ALG  FB 
+@004 000 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+018 012 001 004 003 035 003 010 004 000
+031 014 003 005 003 040 000 001 004 000
+031 011 003 005 003 025 001 000 000 000
+031 015 004 006 002 000 001 001 003 000
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@030 004 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+030 001 000 001 001 024 003 004 003 000
+013 002 000 006 000 000 001 008 003 000
+030 001 000 001 001 024 003 004 007 000
+013 002 000 006 000 000 001 008 007 000
+
+;INS ALG  FB 
+@079 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+015 000 000 002 000 030 003 002 003 000
+013 002 000 007 003 000 000 004 003 000
+015 000 000 002 000 031 003 002 007 000
+012 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@091 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 020 010 005 004 010 000 001 003 000
+031 016 008 007 001 000 000 002 003 000
+021 020 010 005 003 000 000 001 007 000
+031 016 008 007 001 000 000 002 007 000
+
+;INS ALG  FB 
+@164 004 005
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+027 006 011 004 010 035 000 012 007 000
+030 007 001 006 015 000 000 004 000 000
+027 006 011 004 010 035 000 012 000 000
+030 007 001 006 015 000 000 004 003 000
+
+A	MXA1MXB1_M-3LV0r1[r%255r%129]4@79V107o4c%192V107[<e2f+.g+%84f+]16))[e2f+.g+%84f+]8
+
+B	MXA1MXB1_M-3LV103l1r@79V110[o3g+g+f+e2f+2]4d+%168V121@4{o6d+<d+}4@91V115[l16o3a>ea>e<a<a>a>eo3b>f+>f+o3b>f+>f+<c+g+>c+g+c+<c+g+>c+g+c+<c+g+>c+g+o3b>f+>f+o3b]8)[a>ea>e<a<a>a>eo3b>f+>f+o3b>f+>f+<c+g+>c+g+c+<c+g+>c+g+c+<c+g+>c+g+o3b>f+>f+o3b]8)[a>ea>e<a<a>a>eo3b>f+>f+o3b>f+>f+<c+g+>c+g+c+<c+g+>c+g+c+<c+g+>c+g+o3b>f+>f+o3b]8
+
+C	MXA1MXB1_M-3LV111l1r@79V110[o3c+<ba+a2b2]4g+%192@30V115D2[>c+4c+4d+8d+4e4e8l4eef+g+g+f+8bg+g+8g+l8g+f+ed+c+4c+4d+d+4e4ee4e4f+4ed+c+<g+%108f+g+>c+4]2[>c+4c+4d+d+4e4el4eef+g+g+f+8bg+g+8g+l8g+f+ed+c+4c+4d+d+4e4ee4e4f+4ed+c+<g+%108:f+g+>c+4]2f+ed+e[l16c+c+c+rg+rc+rc+g+g+rg+c+c+c+c+c+g+c+c+c+g+c+c+c+g+c+<bb>f+<b]8
+
+D	MXA1MXB1_M-3LV111r1@79V110[o4c+%255&c+%255&c+%255&c+32]2))@12c1g+2f+g+V113@164[<c+c+d+8d+ee8eef+g+g+f+8bg+g+8g+l8g+f+ed+c+4c+4d+d+4e4ee4e4f+4ed+c+<g+%108f+g+>c+4]2)[c+4c+4d+d+4e4el4eef+g+g+f+8bg+g+8g+l8g+f+ed+c+4c+4d+d+4e4ee4e4f+4ed+c+<g+%108:f+g+>c+4]2f+ed+e[l16>eeerbg+erc+f+g+c+bc+g+c+g+eg+c+g+eg+c+g+eg+c+f+d+f+<b]8
+
+E	MXA1MXB1_M-3LV109r1[r%255r%129]4@79V107o4c%192V107[o2a2b.>c+%84<b]16))[a2b.>c+%84<b]8
+
+F	MXA1MXB1_M-3
+
+G	t74MXA1MXB1_M-3Lr1[r%255r%129]2E2,-2,0,8V13q0[l16o4g+>c+d+<g+>c+<g+>e<g+>f+<g+>e<g+>d+<g+>e<g+]8[cg+f+g+]8V15E2,-1,24,1[l8ro6c+rc+rc+rc+]32q2[l16c+c+c+rg+rc+rc+g+g+rg+c+c+c+c+c+g+c+c+c+g+c+c+c+g+c+<bb>f+<b]8
+
+H	MXA1MXB1_M-3Lr1[r%255r%129]2E2,-2,0,8V13q0[l16o5g+>c+d+<g+>c+<g+>e<g+>f+<g+>e<g+>d+<g+>e<g+]8[cg+f+g+]8V15E2,-1,24,1[l8rg+rg+rg+rg+]32[l16eeerbg+erc+f+g+c+bc+g+c+g+eg+c+g+eg+c+g+eg+c+f+d+f+<b]8
+
+I	MXA1MXB1_M-3V15
+
+J	MXA1MXB1_M-3
+
+K	L\V55R0[R0]7R1[R2]4[R3]3R4R0R5t78[[R6]7R7]2[[R8]7:R9]4R10t74
+
+R0	@1c2c2
+R1	@1c2c4l16@256c@2ccc
+R2	l4@129cccc
+R3	l4@129c@130c@129c@130c
+R4	@129c4@130c4[@129c8@130c8]2
+R5	@129c4c8l16@256c@2c@18cccc@8cc@4cc
+R6	\V57l16@129c\V48@128c\V54c\V43c\V57@131c\V48@128c\V54c\V48c\V57@129c\V48@128c\V54c\V43c\V57@131c\V48@128c\V54c\V48c
+R7	\V57l16@129c\V48@128c\V54c\V43c\V57@131c\V48@128c\V54c\V48c\V55@129c@130c@256c@2c@131c@128c@258c@2c
+R8	\V57l16@129c\V48@128c\V54@130c\V43c\V57@129c\V48@128c\V54@130c\V43c\V57@129c\V48@128c\V54@130c\V43c\V57@129c\V48@128c\V54@130c\V43c
+R9	\V57l16@129c\V48@128c\V54@130c\V43c\V57@129c\V48@128c\V54@130c\V43c\V55@129c@130c@256c@2c@131c@128c@258c@2c
+R10	\V57l16@129c\V48@128c\V54@130c\V43c\V57@129c\V48@128c\V54@130c\V43c\V60@530c@146c@530c@18c@514c@128c@1026c@2c

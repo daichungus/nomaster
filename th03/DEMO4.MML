@@ -1,0 +1,46 @@
+#Title          東方に青い空
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           エンディングテーマ
+#Memo           これこそ、場面に合わない曲というもの。
+#Option         /v/c
+#Filename       T_DEMO4.M
+
+;INS ALG  FB 
+@059 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 012 004 006 002 040 001 012 003 000
+024 012 004 008 003 000 001 004 007 001
+021 012 004 006 002 035 001 012 007 000
+024 012 004 008 003 000 001 004 003 001
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+A	MXA1MXB1_M2Lt65q0D0@59V119[l8o3cdg>cdgdc]4)[[<cdg>cdg)^%4dc]2o2g+>d+g>cdg)^%4dco2a+>df>cdf)^%4dc]3r1
+
+B	MXA1MXB1_M2Lt65q0D0@101V122D-2r%255r%129o4g%192c1d1d+%192>c1d1d+%192o3g+1a+1r1
+
+C	MXA1MXB1_M2Lt65q0D0@101V122D2r%255r%129o4d+%192<g+1a+1>c%192d+1f1g%192c1d1r1
+
+D	MXA1MXB1_M2Lt65q0D0@59V111l8r[o3cdg>cdgdc]4)[[<cdg>cdgdc]2o2g+>d+g>cdg)^%4dco2a+>df>cdfdc]3r%84
+
+E	MXA1MXB1_M2
+
+F	MXA1MXB1_M2
+
+G	t70MXA1MXB1_M2Lt65q0D0E2,-2,4,1V14[l8o4cdg>cdgdc]4[[<cdg>cdgdc]2o3g+>d+g>cdgdco3a+>df>cdfdc]3r1
+
+H	MXA1MXB1_M2Lt65q0D0E2,-2,4,1V12l8r[o4cdg>cdgdc]4)[[<cdg>cdgdc]2o3g+>d+g>cdgdco3a+>df>cdfdc]3r%84
+
+I	MXA1MXB1_M2
+
+J	MXA1MXB1_M2
+
+K	

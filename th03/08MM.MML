@@ -1,0 +1,87 @@
+#Title          Strawberry crisis
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           ラスボス　岡崎　夢美のテーマ
+#Memo           ありがちかもしれんが、珍しい曲（自分にとって）
+#Option         /v/c
+#Filename       T_08MM.M
+
+;INS ALG  FB 
+@027 003 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+024 008 001 008 001 013 000 006 003 000
+026 008 003 008 003 030 000 002 007 000
+026 008 003 008 003 028 000 001 007 000
+026 000 000 009 000 000 000 002 003 000
+
+;INS ALG  FB 
+@029 002 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 004 005 008 030 000 008 000 000
+031 012 004 005 002 050 000 001 003 000
+031 012 004 005 002 020 000 000 003 000
+031 016 004 006 001 000 000 001 004 000
+
+;INS ALG  FB 
+@054 004 004
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 017 000 008 007 000
+031 016 000 008 002 000 000 004 007 001
+031 000 000 000 000 020 000 004 003 000
+031 016 000 008 002 000 000 002 003 001
+
+;INS ALG  FB 
+@099 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 029 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+
+;INS ALG  FB 
+@169 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 012 004 012 040 000 008 007 000
+031 014 009 008 007 000 000 004 007 000
+031 018 012 004 012 040 000 008 003 000
+031 014 009 008 007 000 000 004 003 000
+
+A	MXA1MXB1_M-1Lt85q0D0_0@27V117[l8o4g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]2V114[[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4V114[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4]2@99V125>c1.cdd+4c1.dd+fgc1.cdd+fd1<g2>d2d+1.d+fg4d+1.d+fga+>c1.cdd+fd1<g2>d2d+1.d+fg4d+1.fga+>c<g1.d+fga+f1d2f2g1.d+fga+g1.ga+>c4<g1.d+fga+f1a+2>c2@99V127t84[o5g+2>c.<a+.g+g2.d+16f16gf4.g+g.a+.fd+1c4.<g+>d+.d.cc4.<g>d+2fd+dc<b4>g4>c.d.d+:c2]2d+4f4t85q0D0_-2@27V117[o4g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]2V114[[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4V114[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4]2
+
+B	MXA1MXB1_M-1Lt85q0D0_0@27V114[l8o4d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]2V111[[d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4V114[>d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4]2@99V122<c1.cdd+4c1.dd+fgc1.cdd+fd1<g2>d2d+1.d+fg4d+1.d+fga+>c1.cdd+fd1<g2>d2)c1.cdd+4c1.fg4.c1.cdd+fd1<g2>d2d+1.cdd+4d+1.d+fga+>d+1.cdd+fd1g2g2@99V127t84([<f2g+.g.fd+2.c16d16d+d4.fd+.g.dc1<g+4.f>c.<a+.g+g4.d+>c2d4.fg.a.bg.g.>c:<g2]2>c4d4t85q0D0_-2@27V114[o4d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]2V111[[d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4V114[>d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4]2
+
+C	MXA1MXB1_M-1Lt85q0D0_0@29V125o4c%192r%168)l16cccc[[l8ccgcgccg]4[<g+g+>d+<g+>d+<g+g+>d+]2[<a+a+>f<a+>f<a+a+>f]2]4@29V127([[ccgcgccg]4[<g+g+>d+<g+>d+<g+g+>d+]2[<a+a+>f<a+>f<a+a+>f]2]4@29V127[[f>c]4[<d+>c]4[<db]4[d+>c]4[o3g+>d+]4[<g>d+]4[<g>d]4:[<g>d+]4]2[d+>c]2[<f>d]2t85q0D0_-2@29V127<c%192c%168l16cccc[c%192c%168{c<a+}4g+%192a+%192]4
+
+D	MXA1MXB1_M-1Lt85q0D0_0@54V111[l8o4cd+g>c<cd+g>c]4@27V117[<g%192g%168)^%4{gd+}4g+%192a+%192]2[[l4ggg:g]4)^%4{gd+}[g+g+g+g+]2[a+a+a+a+]2]2@54V111@27V117[[gggg]4[g+g+g+g+]2[a+a+a+a+]2]4@169V109[[l16f>cgf<ff>c<f]2[d+>cgd+<d+d+>c<d+]2[db>fd<ddbd]2[d+>cgd+<d+d+>c<d+]2[<g+g+>d+d+<g+g+>d+<g+]2[gg>d+d+<gg>d+<g]2[gg>dd<gg>d<g]2:[gg>d+d+<gg>d+<g]2]2[>d+d+>c<d+]2[ff>d<f]2t85q0D0_-2@54V111[l8cd+g>c<cd+g>c]4@27V114[<g%192g%168)^%4{gd+}4g+%192a+%192]2[[l4ggg:g]4)^%4{gd+}[g+g+g+g+]2[a+a+a+a+]2]2
+
+E	MXA1MXB1_M-1Lt85q0D0_0@29V119o4g%192r%192@27V117[c%192c%168{c<g+}>d+%192f%192]2[[ccc:c]4{c<g+}[>d+d+d+d+]2[ffff]2]2@27V117[[cccc]4[d+d+d+d+]2[ffff]2]4@169V109[[l16>f>cgf<ff>c<f]2[d+>cgd+<d+d+>c<d+]2[db>fd<ddbd]2[d+>cgd+<d+d+>c<d+]2[<g+g+>d+d+<g+g+>d+<g+]2[gg>d+d+<gg>d+<g]2[gg>dd<gg>d<g]2:[gg>d+d+<gg>d+<g]2]2[>d+d+>c<d+]2[ff>d<f]2t85q0D0_-2r%255r%129@27V114[<c%192c%168{c<g+}4>d+%192f%192]2[[l4ccc:c]4{c<g+}[>d+d+d+d+]2[ffff]2]2
+
+F	MXA1MXB1_M-1
+
+G	t70DF8DR4MXA1MXB1_M-1Lt85q0D0_0E1,2,24,1V16o3g%192r%168>g[[l8g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4]2E1,2,24,1V16[[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4]2E2,-2,4,1V16[[l16f>cgf<ff>c<f]2[d+>cgd+<d+d+>c<d+]2[db>fd<ddbd]2[d+>cgd+<d+d+>c<d+]2[<g+g+>d+d+<g+g+>d+<g+]2[gg>d+d+<gg>d+<g]2[gg>dd<gg>d<g]2:[gg>d+d+<gg>d+<g]2]2[>d+d+>c<d+]2[ff>d<f]2t85q0D0_-2E1,2,24,1V16<g%192g%192[[l8>g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4[g>d+c<g>fd<a+>d+c<g>d+c<g>d<a+f]4]2
+
+H	MXA1MXB1_M-1Lt85q0D0_0E1,2,24,1V16o3c%192r%168>d+[[l8d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4[>d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4]2E1,2,24,1V16[[<d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4[>d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4]2E2,-2,4,1V16[[l16f>cgf<ff>c<f]2[d+>cgd+<d+d+>c<d+]2[db>fd<ddbd]2[d+>cgd+<d+d+>c<d+]2[<g+g+>d+d+<g+g+>d+<g+]2[gg>d+d+<gg>d+<g]2[gg>dd<gg>d<g]2:[gg>d+d+<gg>d+<g]2]2[>d+d+>c<d+]2[ff>d<f]2t85q0D0_-2E1,2,24,1V16o3c%192c%192[[l8>d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4[>d+>c<gd+>d<a+g>c<gd+>c<gd+a+gd]4]2
+
+I	MXA1MXB1_M-1
+
+J	MXA1MXB1_M-1
+
+K	LR0R0R14R15[R2]16[R3]15R4[[R7]15R6]2[R5]4[R2]4[R3]7R8R9[R10]7R11[R12]8[R13]7R8
+
+R0	\V63[@129c8@128c8]4
+R1	\V63[@129c8@128c8]3@130c16@128c16@256c8
+R2	\V63[l8@129c@128c@130c@128c]2
+R3	\V63[l8@162c@128c@130c@128c]2
+R4	\V63l16@130c@2ccccccccccc@162cccc
+R5	\V63l8@257c@128ccc@258c@128ccc
+R6	\V63l16@130c@2ccccccccc@1c8@162cc@512c8
+R7	\V63[l16@162c@128ccc@130c@128ccc]2
+R8	\V63l16@162c@128ccc@130c@128ccc@162cc8ccccc
+R9	\V63@256c%192@128c%168@32c4
+R10	@128c%192
+R11	@128c%84@1c16c16@130c4c4c4l16cccc
+R12	l4@1cccc
+R13	[@1c8@128c8]4
+R14	\V63l8@130c\V56@128c[\V63c\V56c]3
+R15	[\V63@128c8\V56c8]3l16@130cccc

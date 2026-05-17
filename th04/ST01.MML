@@ -1,0 +1,66 @@
+#Title          Break the Sabbath
+#Composer       ÇyÇtÇmÅiëæìcÅj
+#Arranger       ÇyÇtÇmÅiëæìcÅj
+#Memo           ìåï˚å∂ëzãΩópÇÃã»
+#Memo           ëΩï™ÇQñ 
+#Option         /v/c
+#Filename       T_ST01.M86
+
+;INS ALG  FB 
+@027 003 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+024 008 001 008 001 013 000 006 003 000
+026 008 003 008 003 030 000 002 007 000
+026 008 003 008 003 028 000 001 007 000
+026 000 000 009 000 000 000 002 003 000
+
+;INS ALG  FB 
+@099 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 029 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1_M-2L_0t73D0q0@99V125o5e1<b1e%168f+g.e.b%120f+.d.ba.b.>d<b1e2ba8a16>d16<b1e2ba8a16>e16<b1e1f+1l8g.a.>df+.a.b)g4.f+4.d4e1l4g.f+.de.<a.>d<b.e.b%84e8f+8g8b.e.>d8<b.al8gabe>e%192&e1e<b>bf+agf+ge%180e16d16e1f+gag32a32g16f+edf+@99V127e%168f+4g1.f+4a4g1.f+4d4e1.f+2e1.e4f+4g1.a4>c4<b1.a4f+4g1.f+2_3t74@99V127[g1.f+2g1.a4f+4]2[b1.>c2<b1.a4>c4]2_1t74@99V125)[e2gf+ee%60r<b>d<b>e4b4af+de%60:r<b>d<b]2e2
+
+B	MXA1MXB1_M-2L_0t73D0q0@27V114[o3b%192&b%168ag%192a%192]2[b%192&b1.a2g%192a%192]2@27V114[l8ebebebebebebebdacgcgcgcgcgcgcgda]4_3t74@27V117[ebebebebebebdadacgcgcgcgcgcgdada]4_1t74@27V117[cgcgdade4beb:ebda]4e2
+
+C	MXA1MXB1_M-2L_0t73D0q0@27V114[o3e%192&e%168dc%192d%192]2[e%192&e1.d2c%192d%192]2@99V127>b%168>de1.df+e1.d<b>c1.d2b1.b>de1.f+ag1.f+de1.d2_3t74@99V127[e1.d2e1.f+d]2[g1.a2g1.f+a]2_1t74@99V125[<b2>e8d8<b8b%60l8rgbgb4>g4f+d<bb%60:rgbg]2<b2
+
+D	MXA1MXB1_M-2L_0t73D0q0@181V109[[l16o3ef+gb>ef+gb>ef+gb>ef+gbgf+e<bgf+e<bgf+e<bgf+e<b]2[>ef+gbgbf+b>ef+gb>ef+gbgf+e<bgf+e<bgf+ebgf+e<b]2]4@181V109[[o5e<bbb>e<b>bf+e<bb>b:e<b>bd]2af+d<a[beeebe>d<abee>d<begf+]2]4_3t74@181V114[[>e<bbb>e<b>bf+e<bb>b:e<b>bd]2af+d<a[beeebe>d<abee>d<begf+]2]4_1t74@181V109[[l8ef+gbef+>d<a:b>f+g<b>f+g<a>d]2:gf+de<b>d<f+a]2ef+bef+beb
+
+E	MXA1MXB1_M-2L_0t73D0q0@181V109(l16r.[[o3ef+gb>ef+gb>ef+gb>ef+gbgf+e<bgf+e<bgf+e<bgf+e<b]2[>ef+gbgbf+b>ef+gb>ef+gbgf+e<bgf+e<bgf+ebgf+:e<b]2:>e<b]4>e32@181V114<e%168f+4g1.f+4a4g1.f+4d4e1.f+2e1.e4f+4g1.a4>c4<b1.a4f+4g1.f+2_3t74@181V111[>eb>eg<eb>eg<eb>eg<eb>eg[<eb>g<e:b>g<e>g]2<a>f+df+]8_1t74@181V109r.[[l8ef+gbef+>d<a:b>f+g<b>f+g<a>d]2:gf+de<b>d<f+a]2ef+bef+beb32
+
+F	MXA1MXB1_M-2
+
+G	t70DF24DS21DR30MXA1MXB1_M-2L_0t73D0q0E2,-1,24,1V12[[l16o3ef+gb>ef+gb>ef+gb>ef+gbgf+e<bgf+e<bgf+e<bgf+e<b]2[>ef+gbgbf+b>ef+gb>ef+gbgf+e<bgf+e<bgf+ebgf+e<b]2]4E2,-1,24,1V14[[o5e<bbb>e<b>bf+e<bb>b:e<b>bd]2af+d<a[beeebe>d<abee>d<begf+]2]4_3t74E2,-1,24,1V16[eb>eg<eb>eg<eb>eg<eb>eg[<eb>g<e:b>g<e>g]2<a>f+df+]8_1t74E2,-1,24,1V15[[l8<ef+gbef+>d<a:b>f+g<b>f+g<a>d]2:gf+de<b>d<f+a]2ef+bef+beb
+
+H	MXA1MXB1_M-2L_0t73D0q0E2,-1,24,1V12(l16r.[[o3ef+gb>ef+gb>ef+gb>ef+gbgf+e<bgf+e<bgf+e<bgf+e<b]2[>ef+gbgbf+b>ef+gb>ef+gbgf+e<bgf+e<bgf+ebgf+:e<b]2:>e<b]2>e32))))[[o5e<ba>e<ba>e<e>e<ba>e<ba>e<e]4[bf+ebf+ebebf+ebf+ebe]4]2E2,-1,24,1V14o2b%168>d4e1.d4f+4e1.d4<b4>c1.d2b1.b4>d4e1.f+4a4g1.f+4d4e1.d2_3t74E2,-1,24,1V16E186,91,160,185V15[[>e<bbb>e<b>bf+e<bb>b:e<b>bd]2af+d<a[beeebe>d<abee>d<begf+]2]4_1t74E2,-1,24,1V15r.[[l8ef+gbef+>d<a:b>f+g<b>f+g<a>d]2:gf+de<b>d<f+a]2ef+bef+beb32
+
+I	MXA1MXB1_M-2
+
+J	MXA1MXB1_M-2
+
+K	L[R0]7R1[R2]7R4[R3R3R3:R8]4R5[R10R11]4[R6:R7]4R9[R6:R8]8R9[R10]6R3R4
+
+R0	r1
+R1	\V30r2.l16@128cccc
+R2	[\V45l16@128c\V30ccc]4
+R3	[\V55l16@513c\V30@128ccc\V60@130c\V30@128ccc]2
+R4	[\V45l16@128c\V30ccc]3\V55@130c\V30@128ccc
+R5	\V55l16@129c\V30@128ccc\V60@130c\V30@128ccc\V60@129c@130cc8@129c@130ccc
+R6	\V60l16@129c\V50@128c\V60@258c\V50@128c\V60@129c@1c@258c8\V60@129c@2c@257c\V45@2c\V60@129c@1c@258c8
+R7	\V60l16@129c@2cc\V45@1c\V60@129c@1c@258c@1c@129cc@257c@129c@66cc@2cc
+R8	[\V60l16@514c\V40@128cc\V60@514c\V40@128cc\V62@514c8]2
+R9	\V63[l16@130c:ccc]4@514c@1c@2c
+R10	\V60[@129c8@258c8@129c16@1c16@258c8]2
+R11	\V60@129c8@258c8@129c16@1c16@258c8l16@129cc@257c@129c@66cc@2cc

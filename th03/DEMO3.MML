@@ -1,0 +1,67 @@
+#Title          久遠の夢
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           エンディングテーマ
+#Memo           これこそ、場面に合わない曲というもの。
+#Option         /v/c
+#Filename       T_DEMO3.M
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@074 000 004
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 007 007 009 002 028 003 006 006 000
+031 006 006 009 001 058 003 005 006 000
+031 009 006 009 001 022 002 000 006 000
+031 006 008 009 015 000 002 001 006 000
+
+;INS ALG  FB 
+@099 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 029 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+A	MXA1MXB1_M4Lt65q0D0@12V119l8ro4ccde2d4gc2.eega2b4>c<a2.ccde4g4d4ec2.eega4>c4<b>cde<a2.t68l16ab>c<aV122[>e2d8c8<b8e%60l8regea4>d4c<bga%84l16ab>c<a]4r2
+
+B	MXA1MXB1_M4Lt65q0D0@101V114ro2eg2g.c%108>c2d.e%108<g2g.c%108>c2d2e2.@99V111l16>ab>c<a[<fga>cfga>co3gab>dga>eaede<a>dc<beedeadc<bgaea>d<b>c<a>c<gab>dgdb>c<aea>e<aea>e<aea>edc<b>c]4r2
+
+C	MXA1MXB1_M4Lt65q0D0@101V117ro2gc2d.e%108a2g+.a%108c2d.e%108a2g+2a2.@74V119l16o4ab>c<a[l8f>c<a>c<g>d<ba4>ecece<b>d]8r2
+
+D	MXA1MXB1_M4Lt65q0D0@12D2V119l8ro4ccde2d4gc2.eega2b4>c<a2.ccde4g4d4ec2.eega4>c4<b>cde<a2.t68l16ab>c<aV122[>e2d8c8<b8e%60l8regea4>d4c<bga%84l16ab>c<a]4r2
+
+E	MXA1MXB1_M4
+
+F	MXA1MXB1_M4
+
+G	t70MXA1MXB1_M4Lt65q0D0E2,-1,24,1V13l8ro4ccde2d4gc2.eega2b4>c<a2.ccde4g4d4ec2.eega4>c4<b>cde<a2.t68E1,2,0,1l16ab>c<a[>e2d8c8<b8e%60l8regea4>d4c<bga%84l16ab>c<a]4r2
+
+H	MXA1MXB1_M4Lt65q0D0E2,-1,24,1D2V13l8ro4ccde2d4gc2.eega2b4>c<a2.ccde4g4d4ec2.eega4>c4<b>cde<a2.t68E1,2,0,1l16ab>c<a[>e2d8c8<b8e%60l8regea4>d4c<bga%84l16ab>c<a]4r2
+
+I	MXA1MXB1_M4
+
+J	MXA1MXB1_M4
+
+K	LR0[R1]7R2[R3]16R0
+
+R0	r2
+R1	r1
+R2	r2.\V50l16@128cccc
+R3	l4@129c@130c@129c@130c

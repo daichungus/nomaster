@@ -1,0 +1,72 @@
+#Title          “Œ•ûŒ¶‘z‹½@` Lotus Land
+#Composer       ‚y‚t‚mi‘¾“cj
+#Arranger       ‚y‚t‚mi‘¾“cj
+#Memo           “Œ•ûŒ¶‘z‹½—p‚Ì‹È
+#Memo           ‘½•ªƒ^ƒCƒgƒ‹H
+#Option         /v/c
+#Filename       T_OP.M86
+
+;INS ALG  FB 
+@027 003 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+024 008 001 008 001 013 000 006 003 000
+026 008 003 008 003 030 000 002 007 000
+026 008 003 008 003 028 000 001 007 000
+026 000 000 009 000 000 000 002 003 000
+
+;INS ALG  FB 
+@029 002 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 004 005 008 030 000 008 000 000
+031 012 004 005 002 050 000 001 003 000
+031 012 004 005 002 020 000 000 003 000
+031 016 004 006 001 000 000 001 004 000
+
+;INS ALG  FB 
+@099 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 029 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+031 014 003 015 003 000 000 001 000 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+A	MXA1MXB1_M1L_0t73D0q0r@29V119q1[l16o5drdddr:dddrdddrdr]4))d>f<a>fe<agefd[[dd>d<ada>d<a]2]4[[<dd>d<ada>d<a]2[cc>c<gcg>c<g]2[<a+a+>a+f<a+>fa+f]2[<aa>ae<a>eae]2]4@29V122q1[<a+a+>a+f<a+>fa+fcc>c<gcgda[dd>d<ada>d<a]2]8_-5t73@99V106[[[>a>fd]5<aa>fd<a>gecgfd<a>fec<ag[a>fd]5<aa>fd<a>gecgfd<a>fec:ga]2<a>c]2
+
+B	MXA1MXB1_M1L_0t73D0q0r@27V117[l1o3aaaa]2@99V127o5ag2l4fga.>d.ec+c+def.e.<ag.>c.d<a.d.gedc+<a>d.a%60e.c.<a>d.a.>c<c+ea>c+d.a%60e.c.<a>d1c+2.c+@99V127D-2<d2e8f8a8d%108r%192d2e8f8g8a%108r%192f2g8a8>d8<f%108r%156a8g8f8D0f2g8a8>d8d%108r%192_-5t73@27V114[o3a%192f1g1]4
+
+C	MXA1MXB1_M1L_0t73D0q0r@27V117[l1o3dddd]2@99V127D2((r8.o5ag2l4fga.>d.ec+c+def.e.<ag.>c.d<a.d.gedc+<a>d.a%60e.c.<a>d.a.>c<c+ea>c+d.a%60e.c.<a>d1c+2.c+16@99V127D2d2e8f8a8d%108r%192d2e8f8g8a%108r%192d2e8f8a8d%108r%156f8e8d8D0d2e8f8a8a%108r%192_-5t73@27V114[o3d%192<a+1>c1]4
+
+D	MXA1MXB1_M1L_0t73D0q0r@99V106)[l16o4dfaf>de<a>efafgfga>d]4)[o4dfaf>de<a>efafgfga>d]4[[o4dfaf>de<a>efafgfga>d]4[o4a>defaf>de<adfg>defd]4]2@99V106[l8<d<a>ded<a>efdefadefa(([[l16adfd]4]2))l8d<a>ded<a:>efdefadefa(([[l16adfd]4]2))]2l8ef+def+adef+a(([[l16adf+d]4]2))_-5t73@101V101[[[<a>fd]5<aa>fd<a>gecgfd<a>fec<ag[a>fd]5<aa>fd<a>gecgfd<a>fec:ga]2<a>c]2
+
+E	MXA1MXB1_M1L_0t73D0q0r@99V106l16r.[o4dfaf>de<a>efafgfg:a>d]4<a32)r.[<dfaf>de<a>efafgfg:a>d]4<a32[r.[<dfaf>de<a>efafgfg:a>d]4<a32r.[<a>defaf>de<adfg>de:fd]4o4f32]2@99V106[r.l8>d<a>ded<a>efdefadefa32(((l16r.[[ad:fd]4:fd]2f32))r.l8d<a>ded<a:>efdefadefa32(((l16r.[[ad:fd]4:fd]2f32))]2l8ef+def+adef+a32(((l16r.[[ad:f+d]4:f+d]2f+32))_-5t73@101V101[r32[[o3a>fd]5<aa>fd<a>gecgfd<a>fec<ag[a>fd]5<aa>fd<a>gecgfd<a>fec:ga]2<a>c32]2
+
+F	MXA1MXB1_M1
+
+G	t70DF28DS24DR24MXA1MXB1_M1L_0t73D0q0rE2,-1,24,1V14)[l16o4dfaf>de<a>efafgfga>d]4)[o4dfaf>de<a>efafgfga>d]4[[o4dfaf>de<a>efafgfga>d]4[o4a>defaf>de<adfg>defd]4]2E2,1,0,1V15[l8<d<a>ded<a>efdefadefa(([[l16<adfd]4]2))l8d<a>ded<a:>efdefadefa(([[l16<adfd]4]2))]2l8>ef+def+adef+a(([[l16<adf+d]4]2))_-5t73E2,1,0,1V12[[[>a>fd]5<aa>fd<a>gecgfd<a>fec<ag[a>fd]5<aa>fd<a>gecgfd<a>fec:ga]2<a>c]2
+
+H	MXA1MXB1_M1L_0t73D0q0rE2,-1,24,1V14l16r.[o4dfaf>de<a>efafgfg:a>d]4<a32)r.[<dfaf>de<a>efafgfg:a>d]4<a32[r.[<dfaf>de<a>efafgfg:a>d]4<a32r.[<a>defaf>de<adfg>de:fd]4o4f32]2E2,1,0,1V15[r.l8>d<a>ded<a>efdefadefa32(((l16r.[[<ad:fd]4:fd]2f32))r.l8d<a>ded<a:>efdefadefa32(((l16r.[[<ad:fd]4:fd]2f32))]2l8>ef+def+adef+a32(((l16r.[[<ad:f+d]4:fd]2f+32))_-5t73E2,1,0,1V12[r32[[a>fd]5<aa>fd<a>gecgfd<a>fec<ag[a>fd]5<aa>fd<a>gecgfd<a>fec:ga]2<a>c32]2
+
+I	MXA1MXB1_M1
+
+J	MXA1MXB1_M1
+
+K	LR0[R1]3R2[R3]3R4[[R3]7R4]2[R5R6]4[R3:R4]4R9[R7]4[R1]3R2[R8]8
+
+R0	\V56@129c16c16c8
+R1	\V60@512c1
+R2	\V60@512c2@1c16c8.@2c16c8c16
+R3	\V60[@129c8@258c8@129c16@1c16@258c8]2
+R4	\V60@129c8@258c8@129c16@1c16@258c8l16@129cc@257c@129c@66cc@2cc
+R5	\V63@514c4\V58l16@128cccc\V63@514c4\V58@128cc@130c8
+R6	\V63@129c8@256c8@129c16@256c8c16@129c8l16@130c@1c@2cccc
+R7	r1
+R8	\V60l4@1cccc
+R9	\V60[l16@130cc@258c@130c]2@129cc@257c@129c@66cc@257cc

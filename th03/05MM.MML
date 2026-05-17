@@ -1,0 +1,118 @@
+#Title          夢消失  ～ Lost Dream
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           カナ・アナベラル（仮）のテーマ。
+#Memo           ちょっとろりだ～（嫌）
+#Memo           かっこよすぎ？　うふふふふふ。（実はロリッ娘はあんま好きくない）
+#Option         /v/c
+#Filename       T_05MM.M
+
+;INS ALG  FB 
+@003 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 005 000 028 000 004 003 000
+018 000 000 008 000 000 000 008 003 000
+031 000 000 005 000 023 000 004 007 000
+018 000 000 008 000 000 000 008 007 000
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@054 004 004
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 017 000 008 007 000
+031 016 000 008 002 000 000 004 007 001
+031 000 000 000 000 020 000 004 003 000
+031 016 000 008 002 000 000 002 003 001
+
+;INS ALG  FB 
+@059 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 012 004 006 002 040 001 012 003 000
+024 012 004 008 003 000 001 004 007 001
+021 012 004 006 002 035 001 012 007 000
+024 012 004 008 003 000 001 004 003 001
+
+;INS ALG  FB 
+@074 000 004
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 007 007 009 002 028 003 006 006 000
+031 006 006 009 001 058 003 005 006 000
+031 009 006 009 001 022 002 000 006 000
+031 006 008 009 015 000 002 001 006 000
+
+;INS ALG  FB 
+@079 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+015 000 000 002 000 030 003 002 003 000
+013 002 000 007 003 000 000 004 003 000
+015 000 000 002 000 031 003 002 007 000
+012 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 032 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 030 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+;INS ALG  FB 
+@169 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 012 004 012 040 000 008 007 000
+031 014 009 008 007 000 000 004 007 000
+031 018 012 004 012 040 000 008 003 000
+031 014 009 008 007 000 000 004 003 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1_M-5L_0@12q0V119[rl8o4dd+dd+<a+4r4>dd+dd+<a+gr4>cfd+dc<gr4>cd+r4dd+]4@101V125<c.d.d+d2d.d+.fd+2g.f.d+d.d+.dc.<a+.g>c2c.d.d+d2d.d+.fd+2d+.f.gf.g.a+>c.<g.>dd+2)c.d.d+d2d.d+.fd+2g.f.d+d.d+.dc.<a+.g>c2c.d.d+d2d.d+.fd+2d+.f.gf.g.a+>c.<g.>dd+2C48r1C96_-4V123@101V123)e2dad2c<b>c8.d8.e8<a1b2>e2dad2cbl8>c.<b.ae.d.ad.c.aa2e2d4a4d2c4<b4>c.d.e<a1b2>e2d4a4d.c.<b>c4<b4b.a.g+g+2g+.a.b>e.g+.b_-4V123@101V125[c4<b>c<a4>e4<b2.e4>c<baga4dge2.e4f4efd4a4e4dec2dc<a+a+4>cd4d4.c+c+4e4f4efd4a4e2.<a4>fedcd4a4>c4.<gg2l4a+.f.a+>c.<g.>c:d.<a.g8e8f+2f2_-5]2)>d1l8d<agef+2
+
+B	MXA1MXB1_M-5L_0@12q0V119[o3c1<a+1a1g+2a+2]4@101l8rV119@101>c.d.d+d2d.d+.fd+2g.f.d+d.d+.dc.<a+.g>c2c.d.d+d2d.d+.fd+2d+.f.gf.g.a+>c.<g.>dd+4.<g.a+.>c<a+2a+.>c.dc2d+.d.c<a+.>c.<a+g.g.d+g2g.a+.>c<a+2a+.>c.dc2c.d.d+d.d+.gg.d+.g>c2rC48r1C96_-4V117@101V123)(e2dad2c<b>c8.d8.e8<a1b2>e2dad2cl8ba.g.ec.<b.>e<b.a.>ee2c2<b4>c4<b2a4g4a.b.>c<e1g2>c2<b4>c4<b.a.ga4g4g+.f.ee2e.e.g+>c.e.g+_-4V123@101V125([<a4gae4>c4<g2.c4ageee4<b>ec2.c4d4cd<a4>f4c4<a>c<g2a+agg4aa+4a4.aa4>c+4d4cd<a4>f4c2.c4dc<aaa4>f4a4.ee2l4f.d.fg.e.g:a.f+.e8c8d2d2_-5]2)a1l8af+ecd2
+
+C	MXA1MXB1_M-5L_0@12q0V119[r8o3g%84r8g%84r8f%84r8d+.r8f.]4@74V127[[l16o5ccgc]4[<a+a+>g<a+]4[aa>f<a]4[g+g+>d+<g+]2[a+a+>f<a+]2]4C48r1C96_-4V124@74V124[[l16ff>c<ff>c<ff]2[gg>d<gg>d<gg]2:[aa>e<aa>e<aa]4]4[eebeebee]4_-4V119@3V122[[<aa>e<aa>e<aa]2[gg>d<gg>d<gg]2[ff>c<ff>c<ff]2[ee>c<ee>c<ee]2[ddaddadd]2[ccgccgcc]2[<a+a+>f<a+a+>f<a+a+]2[aa>e<aa>e<aa]2[>ddaddadd]2[ccgccgcc]2[<a+a+>f<a+a+>f<a+a+]2[>ccgccgcc]2[<a+a+>f<a+a+>f<a+a+]2[>ccgccgcc]2[ddaddadd]4_-5]2
+
+D	MXA1MXB1_M-5L_0@59V106q4[[l16o4gr>d+drcd<ggr>d+d<g>cd<g]2gr>fd+rdd+<ggr>fd+<g>dd+<ggr>d+drcd<ggr>fd+<g>dd+<g@54V114q4]4))[[gr>d+drcd<ggr>d+d<g>cd<g]2gr>fd+rdd+<ggr>fd+<g>dd+<ggr>d+drcd<ggr>fd+<g>dd+<g]4C48r1C96_-4V113@59V116q4[l8aabb>ccee]14[<g+g+aabb>ee]2q0_-4V111@169V117q3[[>c<b>c<e]8fefdfefaedecedegdcd<a+>dcdfedec+edegfefdfefaedecedegdcd<a+>dcdfedecedegdcd<a+>dcdfedecedeg:f+df+dddddf+df+afdfa_-5]2f+df+af+df+af+df+af+df+a
+
+E	MXA1MXB1_M-5L_0@169V103q0[l16o4cgfgd+gdg]16@101V119q0c1c1c1l8c.d.d+d.d+.fl4d+.c.d+d.<a+.ga.>c.fl16ggffdd<a+a+ggffd+d+dd@181V122[q6l4o5cccccccccccdl8d+ffffd<a+q0>c]2@181V125[q6l4cccccccccccdl8d+ffffd<a+q0>c]2C48r1C96_-4V124@59V116q4[l8aabb>ccee]14[<g+g+aabb>ee]2q0_-4V111@79V120[l1o3agfedc<a+a2.>c+4defe<a+>c:d.f2_-5]2dd
+
+F	MXA1MXB1_M-5
+
+G	t77DF3MXA1MXB1_M-5L_0E2,-2,4,1V13q0[[l16o4gg>d+drcd<ggg>d+d<g>cd<g]2gg>fd+rdd+<ggg>fd+<g>dd+<ggg>d+drcd<ggg>fd+<g>dd+<gE2,-1,24,1V15q4]4))[[gg>d+drcd<ggg>d+d<g>cd<g]2gg>fd+rdd+<ggg>fd+<g>dd+<ggg>d+drcd<ggg>fd+<g>dd+<g]4C48r1C96_-4V15E2,-1,24,1V16q4[l8>aabb>ccee]14[<g+g+aabb>ee]2_-4V16E2,-1,24,1V16q3[[c<b>c<e]8fefdfefaedecedegdcd<a+>dcdfedec+edegfefdfefaedecedegdcd<a+>dcdfedecedegdcd<a+>dcdfedecedeg:f+df+dddddP2l16rcccrccccrccccccP1_-5]2l8f+df+af+df+af+df+af+df+a
+
+H	MXA1MXB1_M-5L_0E2,-2,4,1V14q0[l16o4cgfgd+gdg]16E1,2,0,1V16q1c1c1c1l8c.d.d+d.d+.fl4d+.c.d+d.<a+.ga.>c.fl16ggffdd<a+a+ggffd+d+ddE0,0,0,0q4V15[l4o5cccccccccccdl8d+ffffd<a+>c]2E0,0,0,0q4V15[l4cccccccccccdl8d+ffffd<a+>c]2C48r1C96_-4V15E2,-1,24,1V16q4[l8<aabb>ccee]14[<g+g+aabb>ee]2_-4V16E2,-1,24,1V16q3E2,1,0,1V16[l1o3agfedc<a+a2.>c+4defe<a+>c:d.f2_-5]2dd
+
+I	MXA1MXB1_M-5
+
+J	MXA1MXB1_M-5
+
+K	R0L[R1]3R2[R3]6R4R5[[R6]3:R7]4R8R9[[R6]3:R7]4R8[[[R12]3:R13]4R11]2R10
+
+R0	\V60@128c1c1c1c2c4c8@129c16c16
+R1	\V60l4@129cccc
+R2	\V60@129c4c4c4l16cccc
+R3	[\V60l8@129c\V40@1c\V60@130c\V40@1c]2
+R4	[\V60l8@129c\V40@1c:\V60@130c\V40@1c]2\V63@514c4
+R5	\V63l16@130cccccccccccccccc
+R6	\V60[l16@257c@128c@130c@128c:@129c@128c@130c@129c]2c@128c@130c@128c
+R7	\V60[l16@257c@128c@130c@128c:@129c@128c@130c@129c]2@130cccc
+R8	\V60l16@257c@128c@130cc@66cccc@34cc@18cc@10cc@66cc
+R9	\V60@514c4l32@130cccccccc
+R10	\V60[l16@129c\V50@128ccc]8\V60@129c2c2c2c4c8cc
+R11	\V63l16@257c@130ccc@1c@130ccc@34c@1c@34cccccc
+R12	\V60[l16@577c@128c@130c@128c:@129c@128c@130c@129c]2c@128c@130c@128c
+R13	\V60[l16@577c@128c@130c@128c:@129c@128c@130c@129c]2@130cccc

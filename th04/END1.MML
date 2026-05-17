@@ -1,0 +1,51 @@
+#Title          Days
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           バッドエンドの曲。
+#Memo           暗いな～
+#Option         /v/c
+#Filename       T_END1.M86
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1_0t60D0q0@101V114Ll1o1agfe
+
+B	MXA1MXB1_0t60D0q0@101V114Ll1o2edc<b
+
+C	MXA1MXB1_0t60D0q0L@101V119r.l8o2ab>cede4.<a4.b>c<a1g+2.g+ar4.ab>cede4.g4.a4e1dc<bg+bg+>der4.ab>cede4.<a4.b>c<a1g+2.>der4.<ab>cede4.g4.a4e1dc<bg+bg+d<bc1c1c1<b2.>d4e1e1<a1g+2.g+4>c1d1e1g+2b>cdec2.e4<b2.>e4<a1dc<bg+bg+>de
+
+D	MXA1MXB1_0t60D0q0@181V106Lr.l8o3ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<g+b>ce<g+
+
+E	MXA1MXB1_0t60D0q0@181V106((Lr%42l8o3ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<g+b>ce<g+16
+
+F	MXA1MXB1
+
+G	t80DF12DS12DR12MXA1MXB1_0t60D0q0E2,-2,4,1V13Lr.l8o3ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<g+b>ce<g+
+
+H	MXA1MXB1_0t60D0q0E2,-2,4,1V13((Lr%42l8o3ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<ab>ce<g+b>ce<g+16
+
+I	MXA1MXB1
+
+J	MXA1MXB1
+
+K	L[R0R1R1:R1]2R2[R3]8[R4]16
+
+R0	\V56@256c1
+R1	r1
+R2	\V56r2@1c4@258c4
+R3	@1c4@2c4@1c8c8@2c4
+R4	l4@1cccc

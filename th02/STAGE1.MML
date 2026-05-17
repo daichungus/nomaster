@@ -1,0 +1,94 @@
+#Title          End of Daylight
+#Composer       ÇyÇtÇmÅiëæìcÅj
+#Arranger       ÇyÇtÇmÅiëæìcÅj
+#Memo           ÇrÇsÇ`ÇfÇdÅ@ÇQÇÃã»Ç≈Ç∑ÅB
+#Memo           Å@Ç§Å[ÇÒÅAÇ»ÇÒÇæÇÎÇ§ (•_•?
+#Option         /v/c
+#Filename       T_STAGE1.M
+
+;INS ALG  FB 
+@003 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 005 000 028 000 004 003 000
+018 000 000 008 000 000 000 008 003 000
+031 000 000 005 000 023 000 004 007 000
+018 000 000 008 000 000 000 008 007 000
+
+;INS ALG  FB 
+@006 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+022 006 006 004 001 040 002 004 007 000
+028 004 004 005 002 000 002 004 003 000
+022 006 006 004 001 040 002 012 007 000
+028 004 004 005 002 000 002 004 003 000
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@063 004 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+027 004 000 006 015 035 001 003 003 000
+031 007 000 007 015 000 002 001 004 000
+031 007 000 004 014 041 001 014 007 000
+031 008 000 007 015 000 000 004 007 000
+
+;INS ALG  FB 
+@079 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+015 000 000 002 000 030 003 002 003 000
+013 002 000 007 003 000 000 004 003 000
+015 000 000 002 000 031 003 002 007 000
+012 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+;INS ALG  FB 
+@242 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 013 000 015 003 000
+031 021 010 008 003 000 000 008 007 000
+031 000 000 000 000 009 000 012 007 000
+031 021 010 008 003 000 000 008 007 000
+
+A	MXA1MXB1_M-4LV0@12V110l2o5e<a>cd<a%192ad>cd<ad%120e4a>d<a>ef.g4d1f.g4da4g4d%168c4<a%168g8>c8<a%168t+3g8>c8t-12<a1.g4t-5>c4r1t76@3V115[<a%255&a%33>de4f4<a%255&a%33>de4f4]2t75@3V118e8d8<al8ga>edl4<aga>d<a8g8ad2<a8g8a>d8e8al8ga>d<ga>d<ga>d<ga>d<ga>d<ga>d<fgecd<ga>c<fgecd<a>defa>defa>defed<aga>d<ga>d<ga>d<ga>d<ga>d<ee4deadeade>defed<aga>d<ga>d<ga>d<ga>d<ga>d4t75@3V118<a1.g4>c4d1.d4e4l2f<a>gca1.f4g4afeg<g4.a8a1>d4e4f<a>gef+%192
+
+B	MXA1MXB1_M-4L@6V109[o2a%192f%192g%192:e1a1]2l%192aa&)a&)ar1t76@101D0V124[[l8ddrd]4[ffrf]2[ggrg]2]4@101D0V119[[ffrf]2[ggrg]2[aara]4]4@101D0V119[f1g1d%168e4f1g1:a1.d4e4]2a%192
+
+C	MXA1MXB1_M-4LD2@6V109[o2a%192f%192g%192:e1e1]2l%192aa&)a&)ar2.@242V101[o8c32)]8@101D0V124[[l8o1aara]4[a+a+ra+]2[>ccrc]2[aara]4[<a+a+ra+]2[>ccrc]2]2@101D0V119[[<a+a+ra+]2[>ccrc]2[ddrd]4]4@101D0V119[<a+1>c1<a%168a4a+1>c1:d1.<a4a4]2>d%192
+
+D	MXA1MXB1_M-4LV115[r%192]11r1t76@79V118o4a%192d1e2fga%192>c1f2gad1a1d1a2gff%192d1d2<agD2@3V118>e8d8<a2l8ga>edl4<aga>d<a8g8ad2<a8g8a>d8e8al8ga>d<ga>d<ga>d<ga>d<ga>d<ga>d<fgecd<ga>c<fgecd<a>defa>defa>defed<aga>d<ga>d<ga>d<ga>d<ga>d<ee4deadeade>defed<aga>d<ga>d<ga>d<ga>d<gaa4D4@3V118a1.g4>c4d1.d4e4l2f<a>gca1.d4e4fdce<e4.f8f1a4a4>d<f>ecd%168c4
+
+E	MXA1MXB1_M-4L[r%192]11r1t76@63V114[[l8o5a>dad]4[<a+>fa+f]2[cg>c<g]2[>da>d<a]4[<a+>fa+f]2[cg>c<g]2]2@63V117[r4o5a+a+>ffa+a+r4ccgg>ccr4<ddaa>ddaadd<aadc]4@63V117[r4<a+a+>ffa+a+r4ccgg>ccr4<ddaa>ddaadd<aadc]2[r4a+a+>ffa+a+r4ccgg>ccr4<ddaa>ddaadd<aadc]2
+
+F	MXA1MXB1_M-4
+
+G	t72MXA1MXB1_M-4LE2,-1,0,1V14r1.[{o7ad}32]4d%30{dc+}16d%30{dc+}16([{ad}32]4r1.)V9l16o4a>de<a>de<a>d)e<a>de<a>de<a)>de<a>de<a>de)<a>dea>de<a>d(a>de<a>de<a>d(e<a>de<a>de<a(>de<a>de<a>de(<a>dea>de<a>dV10r1.[{<da}]4[{da}8]2r4.[{da}]4[{da}8]2r%108V8[l8o6d{da}]8V8[d{a>d}]8V10[l16o5adfd]24r1t76E2,-1,24,1V10[[l8<a>dad]4[<a+>fa+f]2[cg>c<g]2[>da>d<a]4[<a+>fa+f]2[cg>c<g]2]2E2,-1,24,1V11[r4o4a+a+>ffa+a+r4ccgg>ccr4<ddaa>ddaadd<aadc]4E2,-1,24,1V11[r4<a+a+>ffa+a+r4ccgg>ccr4<ddaa>ddaadd<aadc]2[r4a+a+a+a+>ffr4ccccggr4ddddaa>dd<aadd<aa]2
+
+H	MXA1MXB1_M-4
+
+I	MXA1MXB1_M-4
+
+J	MXA1MXB1_M-4
+
+K	LR0\V55R1[R2]15R3[R4]16[R5]12R6R6R6R7
+
+R0	@512c%192[r%192]10
+R1	r2.V7[@256c32)]8
+R2	[\vb31l8@129c\vb18c@258c@128c]2
+R3	[\vb31l8@129c\vb18c:@258c@128c]2l16@16cc@4cc
+R4	\vb31l4@514c@2ccc
+R5	\V60\vb31l4@1cccc
+R6	\V60\vb31@513c1
+R7	\V60\vb31r1

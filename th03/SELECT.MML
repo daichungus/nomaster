@@ -1,0 +1,61 @@
+#Title          Selection
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           キャラクターセレクトの曲。
+#Memo           暗すぎ。
+#Option         /v/c
+#Filename       T_SELECT.M
+
+;INS ALG  FB 
+@039 005 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 010 014 003 015 032 002 001 000 000
+031 012 014 008 015 000 000 002 000 000
+031 012 014 008 015 000 002 002 000 000
+031 012 014 008 015 000 000 002 000 000
+
+;INS ALG  FB 
+@059 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 012 004 006 002 040 001 012 003 000
+024 012 004 008 003 000 001 004 007 001
+021 012 004 006 002 035 001 012 007 000
+024 012 004 008 003 000 001 004 003 001
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1V3@181V125[[o3g+8.g8.a+:l8g+g+g]6g+a+>c<g.g+.g4a+g+gg.g+.a+4>cc<g]2L_-3[[g+.g.a+4:g+g+g]6g+a+>c<g.g+.g4a+g+gg.g+.a+4>cc<g]1_-1[[g+.g.a+4:g+g+g]6g+a+>c<g.g+.g4a+g+gg.g+.a+4>cc<g]1_2[[g+.g.a+4:g+g+g]6g+a+>c<g.g+.g4a+g+gg.g+.a+4>cc<g]1r1_0[[g+.g.a+4:g+g+g]6g+a+>c<g.g+.g4a+g+gg.g+.a+4>cc<g]1
+
+B	MXA1MXB1V127@181V125[[o3f8.f8.fl8fff]6[e.e.e4eee]2]2L_-3[[f.f.f4fff]6[e.e.e4eee]2]1_-1[[f.f.f4fff]6[e.e.e4eee]2]1_2[[f.f.f4fff]6[e.e.e4eee]2]1r1_0[[f.f.f4fff]6[e.e.e4eee]2]1
+
+C	MXA1MXB1@39V119[[l16o3ff>c<ff>c<ff]3ff>cffc<a+g+[c+c+g+c+c+g+c+c+]4[d+d+a+d+d+a+d+d+]4[ccgccgcc]4]2L_-3[[ff>c<ff>c<ff]3ff>cffc<a+g+[c+c+g+c+c+g+c+c+]4[d+d+a+d+d+a+d+d+]4[ccgccgcc]4]1_-1[[ff>c<ff>c<ff]3ff>cffc<a+g+[c+c+g+c+c+g+c+c+]4[d+d+a+d+d+a+d+d+]4[ccgccgcc]4]1_2[[ff>c<ff>c<ff]3ff>cffc<a+g+[c+c+g+c+c+g+c+c+]4[d+d+a+d+d+a+d+d+]4[ccgccgcc]4]1r1_0[[ff>c<ff>c<ff]3ff>cffc<a+g+[c+c+g+c+c+g+c+c+]4[d+d+a+d+d+a+d+d+]4[ccgccgcc]4]1
+
+D	MXA1MXB1@59V125r2o4f2.rf2r2f2.rf2r2g2.rg2e1e8.f8.g8g2@59V122[ffff]6[gggg]2L_-3@59V122[[ffff]6[gggg]2]1_-1@59V122[[ffff]6[gggg]2]1_2@59V122[[ffff]6[gggg]2]1r1_0@59V122[[ffff]6[gggg]2]1
+
+E	MXA1MXB1@59V125D-2r2o4f2.rf2r2f2.rf2r2g2.rg2e1e8.f8.g8g2D0@59V122[cccc]6[eeee]2L_-3@59V122[[cccc]6[eeee]2]1_-1@59V122[[cccc]6[eeee]2]1_2@59V122[[cccc]6[eeee]2]1r1_0@59V122[[cccc]6[eeee]2]1
+
+F	MXA1MXB1
+
+G	t79DF14DS4DR1MXA1MXB1E1,2,0,1V15[l%192o4c<g+a+g]2L_-3[>c<g+a+g]1_-1[>c<g+a+g]1_2[>c<g+a+g]1r1_0[>c<g+a+g]1
+
+H	MXA1MXB1E1,2,0,1V15[l%192o3fc+d+c]2L_-3[fc+d+c]1_-1[fc+d+c]1_2[fc+d+c]1r1_0[fc+d+c]1
+
+I	MXA1MXB1
+
+J	MXA1MXB1
+
+K	[R0R1]2R0R3R2R3[R4]7R5L[[R4]7R5]3R4[R4]7R5
+
+R0	\V63@129c1
+R1	r2.\V52l16@128c\V30ccc
+R2	\V63l16@129c\V30@128ccc[\V52c\V30ccc]3
+R3	[\V52l16@128c\V30ccc]4
+R4	[\V60l16@130c\V30@128ccc]4
+R5	[\V60l16@130c\V30@128ccc]3\V63@130cccc

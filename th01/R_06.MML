@@ -1,0 +1,81 @@
+#Title          Oriental Magician 
+#Composer       ÇyÇtÇmÅiëæìcÅj
+#Arranger       ÇyÇtÇmÅiëæìcÅj
+#Memo           ËÀàŸì`ÇÃã»ÅBì¡ï ÉAÉåÉìÉWî≈
+#Option         /v/c
+#Filename       T_R_06.M2
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@023 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 002 000 030 003 004 003 000
+031 002 000 007 003 000 000 004 003 000
+031 000 000 002 000 031 003 002 007 000
+031 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@027 003 006
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+024 008 001 008 001 013 000 006 003 000
+026 008 003 008 003 030 000 002 007 000
+026 008 003 008 003 028 000 001 007 000
+026 000 000 009 000 000 000 002 003 000
+
+;INS ALG  FB 
+@029 002 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 004 005 008 030 000 008 000 000
+031 012 004 005 002 050 000 001 003 000
+031 012 004 005 002 020 000 000 003 000
+031 016 004 006 001 000 000 001 004 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1_M-1L_0t82q0D0*A0@27V109o4c%192<g+%192g%192d+1f2g2@23V122MWA0MA24,1,6,2MDA8,1,0*A1[o5c1.<a+>d+c1.<a+>d+f1.d+f<a+16>c%78(<a+)g+a+16g+16g2>c1.<a+>d+c1.<a+>d+f1.gg+g2.g+a+2gd+]2_0t82q0D0*A0@23V120MWA0MA24,1,6,2MDA8,1,0*A1[g+1g2d+2d+8f8f2.g8g+8g+2.g2.g+a+2gd+c%192]2@101V120*A0[r8<c8f8g+%60l8rcfg+<a+>d+g<a+rg+>c+f%60r<g+>c+f<g+>c+f<g+ra+>d+g%60r<a+>d+g<a+>d+g<a+r>cfg+cfg+ca+cg+cgc:g+c]2g+c
+
+B	MXA1MXB1_M-1L_0t82q0D0*A0@12V112[l16o4fcfcgcg+cfcgcg+cfcfcfcgcg+cfca+cg+cgcg+cg+cgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcg+cfcgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcfcfcgcg+cfcgcg+cfcfcfcgcg+c)fca+cg+c:gg+(]5gg+_0t82q0D0*A0@27V109l%192c<g+a+>cr%255r%255r%255r32@101V120*A0l8r.(([rcfg+%60rcfg+<a+>d+g<a+rg+>c+f%60r<g+>c+f<g+>c+f<g+ra+>d+g%60r<a+>d+g<a+>d+g<a+r>cfg+cfg+ca+cg+cgc:g+c]2g+16
+
+C	MXA1MXB1_M-1L_0t82q0D0*A0@27V109o3f%192c+%192c%192<g+1a+2>c2@29V120[[l8>f>c]8[<c+g+]8[cg]8[<g+>d+]4[<a+>f]2[cg]2]4_0t82q0D0*A0@27V109l%192<fc+d+f@29V120[l8>f>c]8[<c+g+]8[d+a+]8[f>c]8[[<f>c]8[<c+g+]8[cg]8[<g+>d+]4[<a+>f]2[cg]2]2
+
+D	MXA1MXB1_M-1L_0t82q0D0*A0@181V80MA0,6,2,12MWA6*A2[o6c%192]2*A6c%192c%192*A0@12V110[[<c.c8c.c8]7c.c8g8l16a+cg+cgg+]4_0t82q0D0*A0@12V110[r<g+cgcfcgg+cgcfgg+f]32
+
+E	MXA1MXB1_M-1L_0t82q0D0*A0@181V80MA0,6,2,12MWA6*A2[o5f%192]2*A6>d+%192<f%192*A0@12V110[[<f.f8f.f8]7f.f8f8l16ra+cg+cg]4_0t82q0D0*A0@12V110[fcfcgcg+cfcgcg+cfcfcfcgcg+cfca+cg+cgcg+cg+cgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcg+cfcgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcfcfcgcg+cfcgcg+cfcfcfcgcg+c)fca+cg+cgg+(]4
+
+F	MXA1MXB1_M-1L_0t82q0D0*A0@12V112l16r.(([o4fcfcgcg+cfcgcg+cfcfcfcgcg+cfca+cg+cgcg+cg+cgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcg+cfcgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcfcfcgcg+cfcgcg+cfcfcfcgcg+c)fca+cg+c:gg+(]5g32_0t82q0D0*A0@23V120D4(([>g+1g2d+2d+8f8f2.g8g+8g+2.g2.g+4a+2g4d+4c%192]2@181V110*A0[r8<c8f8g+%60l8rcfg+<a+>d+g<a+rg+>c+f%60r<g+>c+f<g+>c+f<g+ra+>d+g%60r<a+>d+g<a+>d+g<a+r>cfg+cfg+ca+cg+cgcg+c]2
+
+G	t80DF8DS8DR8MXA1MXB1_M-1L_0t82q0D0*A0E0,0,0,0V2MA0,6,1,12MWA6*A2[o6c%192]2*A6c%192c%192*A0E2,-1,24,1V14[[c.c8c.c8]7c.c8g8l16a+cg+cgg+]4_0t82q0D0*A0E2,-2,4,1V14[r<g+cgcfcgg+cgcfgg+f]32
+
+H	MXA1MXB1_M-1L_0t82q0D0*A0E0,0,0,0V2MA0,6,1,12MWA6*A2[o5f%192]2*A6>d+%192<f%192*A0E2,-1,24,1V14[[f.f8f.f8]7f.f8f8l16ra+cg+cg]4_0t82q0D0*A0E2,-2,4,1V14[fcfcgcg+cfcgcg+cfcfcfcgcg+cfca+cg+cgcg+cg+cgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcg+cfcgcg+cfcgcg+cfcfcfcgcg+cfcgcg+gfcfcfcgcg+cfcgcg+cfcfcfcgcg+c)fca+cg+cgg+(]4
+
+I	MXA1MXB1_M-1
+
+J	MXA1MXB1_M-1
+
+K	LR0[R2]16[R3]16R0[R2]8[R3]16
+
+R0	\V52@514c%192c%192c%192c%132l16@1cc@130cccc@64cccc
+R1	\V54[l16@129c@128c@130c@128c@129c@128c@130c@129c]2
+R2	\V54[l8@129c@128c@129c@257c]2
+R3	\V54[l8@129c@256c@130c@256c]2

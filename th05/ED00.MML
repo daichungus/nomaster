@@ -1,0 +1,58 @@
+#Title          神社
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           怪綺談用の曲
+#Memo           エンディング用の曲
+#Option         /v/c
+#Filename       T_ED00.M2
+
+;INS ALG  FB 
+@023 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 002 000 030 003 004 003 000
+031 002 000 007 003 000 000 004 003 000
+031 000 000 002 000 031 003 002 007 000
+031 002 000 007 003 000 000 004 007 000
+
+;INS ALG  FB 
+@101 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 000 008 000 003 035 002 012 003 000
+026 010 007 006 002 000 001 004 003 000
+028 000 008 000 003 033 002 012 007 000
+026 010 007 006 002 000 001 004 007 000
+
+;INS ALG  FB 
+@181 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 000 000 027 000 008 007 000
+031 016 000 008 002 000 000 004 007 000
+031 000 000 000 000 030 000 008 003 000
+031 016 000 008 002 000 000 004 003 000
+
+A	MXA1MXB1_M1L_0t72q0D0*A0[r%255r%255r%162@23V114MWA0MA24,1,6,2*A1r2l8o5cdd+fq0D0@23V114[g2l4cgfd<a+g+g.c%108l8cdd+fg2l4cgfd<a+g+g.>c8:c1l8>cdd+f]2<c1.:_-3]2
+
+B	MXA1MXB1_M1L_0t72q0D0*A0[@23V110[l1o2gfd+f]2q0D0@23V110[d+fg%168f4]4:_-3]2
+
+C	MXA1MXB1_M1L_0t72q0D0*A0[@23V110[l1o2c<a+g+a+]2q0D0@23V110[g+a+>c%168<a+4]4:_-3]2
+
+D	MXA1MXB1_M1L_0t72q0D0*A0[@101V105o3g2.fg2a+2g.c8c%120dg2.fg2>d2d+.c8c1.q0D0@181q1V110[l8cdd+>c<gfd+dd+fg>cdd+<gf>c<gfgd+gdd+cgdd+cgdd+<cdd+>c<gfd+dd+fg>cdd+<gf>c<gfgd+gdd+cgdd+cgdd+]2:_-3]2
+
+E	MXA1MXB1_M1L_0t72q0D0*A0[@101V105o3c2.cc2d2d+.<g8g1.>c2.cc2f2g.g8g1.q0D0@181q1V110(([[l16g+g+>d+<g+g+>cd+<g+]2[a+a+>f<a+a+>df<a+]2[>cdd+gcdd+g]4[o2g+g+>d+<g+g+>cd+<g+]2[a+a+>f<a+a+>df<a+]2[>cdd+gcdd+g]4]2:_-3]2
+
+F	MXA1MXB1_M1L_0t72q0D0*A0[r%255r%255r%162@23V114D2(r2l8o5cdd+fq0D0@23V114D2([g2l4cgfd<a+g+g.c%108l8cdd+fg2l4cgfd<a+g+g.>c8:c1l8>cdd+f]2<c1.:_-3]2
+
+G	t80DF8DS8DR6MXA1MXB1_M1L_0t72q0D0*A0[E1,2,24,1V12o4g2.fg2a+2g.c8c%120dg2.fg2>d2d+.c8c1.q0D0E2,-2,4,1V14[l8cdd+>c<gfd+dd+fg>cdd+<gf>c<gfgd+gdd+cgdd+cgdd+<cdd+>c<gfd+dd+fg>cdd+<gf>c<gfgd+gdd+cgdd+cgdd+]2:_-3]2
+
+H	MXA1MXB1_M1L_0t72q0D0*A0[E1,2,24,1V12o4c2.cc2d2d+.<g8g1.>c2.cc2f2g.g8g1.q0D0E2,-2,4,1V14(([[l16g+g+>d+<g+g+>cd+<g+]2[a+a+>f<a+a+>df<a+]2[>cdd+gcdd+g]4[o3g+g+>d+<g+g+>cd+<g+]2[a+a+>f<a+a+>df<a+]2[>cdd+gcdd+g]4]2:_-3]2
+
+I	MXA1MXB1_M1
+
+J	MXA1MXB1_M1
+
+K	L[R0]7R1[R2]8[R3]8[R3]24
+
+R0	\V56l4r@129c@1cc
+R1	\V56l4r@129c@2cc
+R2	\V56[@129c4@258c4]2
+R3	r1

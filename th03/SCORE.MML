@@ -1,0 +1,67 @@
+#Title          霊人の休日
+#Composer       ＺＵＮ（太田）
+#Arranger       ＺＵＮ（太田）
+#Memo           東方夢時空用の曲
+#Memo           ネームレジストの曲。
+#Memo           こういう曲も好き。でも、なんかちーがーうー。
+#Option         /v/c
+#Filename       T_SCORE.M
+
+;INS ALG  FB 
+@003 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 000 000 005 000 028 000 004 003 000
+018 000 000 008 000 000 000 008 003 000
+031 000 000 005 000 023 000 004 007 000
+018 000 000 008 000 000 000 008 007 000
+
+;INS ALG  FB 
+@012 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+021 004 002 004 002 040 000 012 003 000
+024 012 004 006 002 000 000 004 007 001
+021 004 002 004 002 035 000 006 007 000
+024 012 004 006 002 000 000 002 003 001
+
+;INS ALG  FB 
+@056 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+028 010 004 003 002 040 001 012 003 000
+026 016 008 007 004 000 001 004 007 000
+028 010 004 003 002 040 001 009 007 000
+026 016 008 007 004 000 001 003 003 000
+
+;INS ALG  FB 
+@169 004 007
+;AR  DR  SR  RR  SL  TL  KS  ML DT1 AMS
+031 018 012 004 012 040 000 008 007 000
+031 014 009 008 007 000 000 004 007 000
+031 018 012 004 012 040 000 008 003 000
+031 014 009 008 007 000 000 004 003 000
+
+A	MXA1MXB1L@56V122rl8o3a+f>c<fa+f>c<fa+f>c<f>d+<f>c<fa+f>c<fa+f>c<fa+f>c<f>d+<d+r4a+f>c<fa+f>c<fa+f>c<f>d+<f>c<fa+f>c<fa+f>c<fa+fa+g+gg+
+
+B	MXA1MXB1L@12V125r%255r%255r%255r32o5f1c2<a+>d+c1<f2l8a+g+gg+r4a+4>c4<f%216gg+a+>c<g2
+
+C	MXA1MXB1L@12V119r%255r%255r%255r%27o5f1c2<a+>d+c1<f2l8a+g+gg+r4a+4>c4<f%216gg+a+>c<d+4
+
+D	MXA1MXB1@3V117q6l%255rrrrrrr16L[l8o3cccccccc]3ccccffgg+[cccccccc]3ccccccccr%255r%255r%255r32
+
+E	MXA1MXB1L@169V111rl8o3a+f>c<fa+f>c<fa+f>c<f>d+<f>c<fa+f>c<fa+f>c<fa+f>c<f>d+<d+r4a+f>c<fa+f>c<fa+f>c<f>d+<f>c<fa+f>c<fa+f>c<fa+fa+g+gg+
+
+F	MXA1MXB1
+
+G	t72MXA1MXB1LE2,1,0,1V14r8o4c%180c%192r8<g+%180&g+1a+1
+
+H	MXA1MXB1LE2,1,0,1V14o3f%192f%192c+%192&c+1d+1
+
+I	MXA1MXB1
+
+J	MXA1MXB1
+
+K	[R0]15R1L[R2]15R3
+
+R0	\V50@128c1
+R1	\V50@128c2.\V60l16@130cccc
+R2	[\V55l8@129c\V45@128c\V60@130c\V45@128c]2
+R3	[\V55l8@129c\V45@128c:\V60@130c\V45@128c]2\V62@514c\V45@128c
