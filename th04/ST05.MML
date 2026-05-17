@@ -1,8 +1,8 @@
 #Title          Dream Land
-#Composer       ‚y‚t‚mi‘¾“cj
-#Arranger       ‚y‚t‚mi‘¾“cj
-#Memo           Œ¶‘z‹½‚Ì‹ÈB
-#Memo           ‚±‚è‚á‚Ü‚½‚Ü‚½B
+#Composer       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Arranger       ï¿½yï¿½tï¿½mï¿½iï¿½ï¿½ï¿½cï¿½j
+#Memo           ï¿½ï¿½ï¿½zï¿½ï¿½ï¿½Ì‹ÈB
+#Memo           ï¿½ï¿½ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½Ü‚ï¿½ï¿½B
 #Option         /v/c
 #Filename       T_ST05.M86
 
@@ -54,25 +54,25 @@
 031 014 003 015 003 000 000 001 000 000
 031 014 003 015 003 000 000 001 000 000
 
-A	MXA1MXB1_M-3Lt74_0@23V114o4b.>e%60f+.g.ae.f+.g2.l8f+ed<ab4.>e%60d4.<a4.f+4e1.V119@12ef+gbL@12V122>e2.l4gf+d<b>f+f+g8e.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab1.>ef+gb>e2.l4gf+df+ag.f+.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab4.>e%156_-4@23V122>e2.l4gf+d<b>f+f+g8e.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab1.>ef+gb>e2.l4gf+df+ag.f+.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab4.>e%156@54V111[l16<eebeeabe]2[eebeeabe]2[ddbddabd]2[ee>c+<ee>c+<ee]2[eebeeabe]2[eebeeabe]2[eebeeabe]3def+>d<af+d<a[o4eebeeabe]2[eebeeabe]2[ddbddabd]2[ee>c+<ee>c+<ee]2[eebeeabe]2[eebeeabe]2[eebeeabe]3def+>d<af+d<a_0r2V119@12l8>ef+gb
+A	MXA1MXB1Lt74_0@23V114o4b.>e%60f+.g.ae.f+.g2.l8f+ed<ab4.>e%60d4.<a4.f+4e1.V119@12ef+gbL@12V122>e2.l4gf+d<b>f+f+g8e.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab1.>ef+gb>e2.l4gf+df+ag.f+.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab4.>e%156_-4@23V122>e2.l4gf+d<b>f+f+g8e.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab1.>ef+gb>e2.l4gf+df+ag.f+.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab4.>e%156@54V111[l16<eebeeabe]2[eebeeabe]2[ddbddabd]2[ee>c+<ee>c+<ee]2[eebeeabe]2[eebeeabe]2[eebeeabe]3def+>d<af+d<a[o4eebeeabe]2[eebeeabe]2[ddbddabd]2[ee>c+<ee>c+<ee]2[eebeeabe]2[eebeeabe]2[eebeeabe]3def+>d<af+d<a_0r2V119@12l8>ef+gb
 
-B	MXA1MXB1_M-3Lt74_0@99V117o4b1a1g1.a2b1a1b1.@12V122<a2L@12V119[l1gab>c+<ga<b.>a2]2_-4@12V122[gab>c+<ga<b.>a2]2@12V122[gab>c+<ga<b.>a2]2_0r2@12V122a2
+B	MXA1MXB1Lt74_0@99V117o4b1a1g1.a2b1a1b1.@12V122<a2L@12V119[l1gab>c+<ga<b.>a2]2_-4@12V122[gab>c+<ga<b.>a2]2@12V122[gab>c+<ga<b.>a2]2_0r2@12V122a2
 
-C	MXA1MXB1_M-3Lt74_0@99V117o4e1d1c1.d2e1f+1g1.@12V122<f+2L@12V119[l1cddecde.d2]2_-4@12V122[cddecde.d2]2@12V122[cddecde.d2]2_0r2@12V122f+2
+C	MXA1MXB1Lt74_0@99V117o4e1d1c1.d2e1f+1g1.@12V122<f+2L@12V119[l1cddecde.d2]2_-4@12V122[cddecde.d2]2@12V122[cddecde.d2]2_0r2@12V122f+2
 
-D	MXA1MXB1_M-3Lt74_0@23V114D-2(%8o4b.>e%60f+.g.ae.f+.g2.l8f+ed<ab4.>e%60d4.<a4.f+4e1.V114@12r16.ef+gb32L@12V122r16.(%8D2>e2.l4gf+d<b>f+f+g8e.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab1.>ef+gb>e2.l4gf+df+ag.f+.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab4.>e%147_-4@43V111[[>e.f+.g4abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2@43V114[[>e.f+.g4abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2_0r2V114@12>ef+gb
+D	MXA1MXB1Lt74_0@23V114D-2(%8o4b.>e%60f+.g.ae.f+.g2.l8f+ed<ab4.>e%60d4.<a4.f+4e1.V114@12r16.ef+gb32L@12V122r16.(%8D2>e2.l4gf+d<b>f+f+g8e.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab1.>ef+gb>e2.l4gf+df+ag.f+.dc+8<b8a2ega8b8g.e8f+l8gaf+ed<ab4.>e%147_-4@43V111[[>e.f+.g4abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2@43V114[[>e.f+.g4abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2_0r2V114@12>ef+gb
 
-E	MXA1MXB1_M-3Lt74_0r%255r%255r%255r32L@79V109[ro4b>e2l1f+ga<ed<b.>d2]2_-4@43V111[>c8.d8.e4l8f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2@43V114[c.d.e4f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2_0r1
+E	MXA1MXB1Lt74_0r%255r%255r%255r32L@79V109[ro4b>e2l1f+ga<ed<b.>d2]2_-4@43V111[>c8.d8.e4l8f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2@43V114[c.d.e4f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2_0r1
 
-F	MXA1MXB1_M-3
+F	MXA1MXB1
 
-G	t80DF12DS12DR12MXA1MXB1_M-3Lt74_0E2,-2,4,1rV15[l16o5ef+gb(]7r%216V15[ef+gb(]7r%192LE19,1,2,15,2,0V13r4<b4>e2l1f+ga<ed<b.E2,-2,4,1V14l16o5gf+e<b>d<agf+[ef+gbgbgf+]6[c+egagf+ec+]2[ef+gbgbgf+]7r2_-4E2,-2,4,1V15[[e8.f+8.g4l8abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2E2,-2,4,1V16[[>e.f+.g4abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2_0r2E1,2,24,1V12r4>a4
+G	t80DF12DS12DR12MXA1MXB1Lt74_0E2,-2,4,1rV15[l16o5ef+gb(]7r%216V15[ef+gb(]7r%192LE19,1,2,15,2,0V13r4<b4>e2l1f+ga<ed<b.E2,-2,4,1V14l16o5gf+e<b>d<agf+[ef+gbgbgf+]6[c+egagf+ec+]2[ef+gbgbgf+]7r2_-4E2,-2,4,1V15[[e8.f+8.g4l8abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2E2,-2,4,1V16[[>e.f+.g4abr]2e.f+.g4a>drc+.d.ee<a16>d<a16>c+16<f+16[e.f+.g4abr]2e.f+.g4abre.f+.ga<b16>g<b16>f+16<b16]2_0r2E1,2,24,1V12r4>a4
 
-H	MXA1MXB1_M-3Lt74_0E2,-2,4,1rV15[l16o4b>deg(]7r%216V15[b>deg(]7r%192LE19,1,2,15,2,0V13r4o4e4g2l1ab>c+<gf+<gf+2E2,-2,4,1V14l16o5bagf+gf+ed[o3b>def+]12[<a>c+de]4[b>def+gbgf+]7r2_-4E2,-2,4,1V15[<c8.d8.e4l8f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2E2,-2,4,1V16[c.d.e4f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2_0r2E1,2,24,1V10r4f+4
+H	MXA1MXB1Lt74_0E2,-2,4,1rV15[l16o4b>deg(]7r%216V15[b>deg(]7r%192LE19,1,2,15,2,0V13r4o4e4g2l1ab>c+<gf+<gf+2E2,-2,4,1V14l16o5bagf+gf+ed[o3b>def+]12[<a>c+de]4[b>def+gbgf+]7r2_-4E2,-2,4,1V15[<c8.d8.e4l8f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2E2,-2,4,1V16[c.d.e4f+grd.d.e4f+gr<b.>d.e4f+bra.b.>c+c+.<b.ac.d.e4f+grd.d.e4f+gr<b.>d.e4f+gr<b.>d.ef+.e.d]2_0r2E1,2,24,1V10r4f+4
 
-I	MXA1MXB1_M-3
+I	MXA1MXB1
 
-J	MXA1MXB1_M-3
+J	MXA1MXB1
 
 K	R0R1R0R2R3R3R3R4L[R5]7R6[R7]4R8R9R1R2[R7]7R8[R10]7R11[R1]7R2[R7]4R8R9R1R2R13
 
